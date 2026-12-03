@@ -1,101 +1,101 @@
 {
- "as_of": "2026-12-02T07:56:28Z",
+ "as_of": "2026-12-03T12:30:54Z",
  "crack_o_meter": {
-  "as_of": "2026-11-24",
+  "as_of": "2026-12-01",
   "label": "Gaping",
   "level": 3,
-  "percentile": 96.9,
-  "stale": true,
+  "percentile": 96.3,
+  "stale": false,
   "unit": "USD/bbl",
-  "value": 67.506
+  "value": 62.328
  },
  "deltas": {
   "brent": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 91.8,
+   "as_of": "2026-12-01",
+   "delta": 6.48,
+   "now": 98.28,
    "prev": 91.8,
    "prev_as_of": "2026-11-24",
    "unit": "USD/bbl"
   },
   "brent_wti_spread": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 9.56,
+   "as_of": "2026-12-01",
+   "delta": 2.0,
+   "now": 11.56,
    "prev": 9.56,
    "prev_as_of": "2026-11-24",
    "unit": "USD/bbl"
   },
   "crack_321": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 33.498,
+   "as_of": "2026-12-01",
+   "delta": -0.966,
+   "now": 32.532,
    "prev": 33.498,
    "prev_as_of": "2026-11-24",
    "unit": "USD/bbl"
   },
   "diesel_crack": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 67.506,
+   "as_of": "2026-12-01",
+   "delta": -5.178,
+   "now": 62.328,
    "prev": 67.506,
    "prev_as_of": "2026-11-24",
    "unit": "USD/bbl"
   },
   "gasoline_crack": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 2.154,
+   "as_of": "2026-12-01",
+   "delta": -1.86,
+   "now": 0.294,
    "prev": 2.154,
    "prev_as_of": "2026-11-24",
    "unit": "USD/bbl"
   },
   "gasoline_nyh": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 2.237,
+   "as_of": "2026-12-01",
+   "delta": 0.11,
+   "now": 2.347,
    "prev": 2.237,
    "prev_as_of": "2026-11-24",
    "unit": "USD/gal"
   },
   "heating_oil_nyh": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 3.603,
+   "as_of": "2026-12-01",
+   "delta": 0.051,
+   "now": 3.654,
    "prev": 3.603,
    "prev_as_of": "2026-11-24",
    "unit": "USD/gal"
   },
   "jet_crack": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 50.874,
+   "as_of": "2026-12-01",
+   "delta": -8.958,
+   "now": 41.916,
    "prev": 50.874,
    "prev_as_of": "2026-11-24",
    "unit": "USD/bbl"
   },
   "jet_gulf": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 3.397,
+   "as_of": "2026-12-01",
+   "delta": -0.059,
+   "now": 3.338,
    "prev": 3.397,
    "prev_as_of": "2026-11-24",
    "unit": "USD/gal"
   },
   "retail_diesel_us": {
    "as_of": "2026-11-30",
-   "delta": -0.221,
+   "delta": 0.0,
    "now": 5.474,
-   "prev": 5.695,
-   "prev_as_of": "2026-11-23",
+   "prev": 5.474,
+   "prev_as_of": "2026-11-30",
    "unit": "USD/gal"
   },
   "retail_gasoline_us": {
    "as_of": "2026-11-30",
-   "delta": -0.137,
+   "delta": 0.0,
    "now": 3.505,
-   "prev": 3.642,
-   "prev_as_of": "2026-11-23",
+   "prev": 3.505,
+   "prev_as_of": "2026-11-30",
    "unit": "USD/gal"
   },
   "steo_consumption": {
@@ -126,27 +126,27 @@
    "unit": "million barrels per day"
   },
   "ulsd_nyh": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 3.793,
+   "as_of": "2026-12-01",
+   "delta": 0.031,
+   "now": 3.824,
    "prev": 3.793,
    "prev_as_of": "2026-11-24",
    "unit": "USD/gal"
   },
   "wti": {
-   "as_of": "2026-11-24",
-   "delta": 0.0,
-   "now": 82.24,
+   "as_of": "2026-12-01",
+   "delta": 4.48,
+   "now": 86.72,
    "prev": 82.24,
    "prev_as_of": "2026-11-24",
    "unit": "USD/bbl"
   }
  },
  "fallback": true,
- "fetched_at": "2026-12-02T07:57:54Z",
- "generated_at": "2026-12-02T07:57:54Z",
- "headline": "Diesel crack: no fresh FRED data, last value $67.51/bbl (as of 2026-11-24)",
- "inputs_digest": "0a9f5a9a537b7a58b4af95560874bcfc4a619482",
+ "fetched_at": "2026-12-03T12:34:56Z",
+ "generated_at": "2026-12-03T12:34:56Z",
+ "headline": "Diesel crack -5.18 $/bbl since last update, now $62.33/bbl (as of 2026-12-01)",
+ "inputs_digest": "2615d7e4029ccee3c606f440db4e7579c98a17bd",
  "model": "",
  "provider": "none",
  "quips": [],
@@ -157,33 +157,33 @@
  "what_changed": [
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUxqNkVkd2ZPZlRQam1ZbEc1am45SWFHSDNJeGFDQU5qQVJlQmpsZTI2Mjh0YkNjUTB4ZklmZEY1NlJxeWJJSHNzcHVOcnVqTDE3M3gwWTVpVjhTZGx0QnJTN1MxSmN3WHBXUDdBRHphWlJEMzFocDJCeGJSZjY1ek0ybW9Bak9fTlRJcWc5enE4VFBYVkpDWW1faDVEWkR2dzNpLTNXZzVEV09VbjUw?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbE5ZQlV1WGZBaFRFT2pVQnhxRUxRZDY4ckhydDNzc2V1Nk1fWXhXVjRSUFZidFJsWkk2a0R6TGdLLUdCaXowSWVaNXBmT3BlSE85R3owRWF1bEdEcldPWEJXNEhLTmVJMDA0NDNROUtkQXY1NGlrWVhwR0tJbl9iVDdydDRTVG1SbEpvQWN0R19jNUtLak9xUU14QW4?oc=5"
    ],
-   "text": "Iran’s Guards Say Two Oil Tankers Hit Sea Mines in Strait of Hormuz"
+   "text": "Gulf attacks top 150 following latest strike on LNG carrier"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOGtWakd5MXJudGsxRzlBMDNWeGM4VmE0X1Y5S0FaV0tybmQwNjIzV192SldLWlVONkVwU1FNRWNETTg1dUZjcndHWFl4V1NHTDBXMDlMYmJpZS1qdnFjWXc2T3ZrZnkyd09MOXJSOVdnUkJPckRHeG85Y2llMmZLTVBzUlBDYmEyT3hOX0NmTjNXRU5wQ2Y0ZEVNdjNKM1lWamZJeHFYek5QSk1HX2hpUHBCM0hHUkh4cUdRWkRycllqcWZ4RlN4QUl2Q2R0Rmg1enVfb1pSYw?oc=5"
+    "https://oilprice.com/Latest-Energy-News/World-News/Indian-State-Miner-IREL-to-Test-Rare-Earths-from-Vietnam.html"
    ],
-   "text": "Japan enacts law to help companies secure crude oil through routes other than Strait of Hormuz"
+   "text": "Indian State Miner IREL to Test Rare Earths from Vietnam"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWJ6UTNSQUctbGpFRXRUeFdqU0JxUExyckV5SDFBaXgydFVtaTlHc3NhdkVLeXJWLVZCXzZZOWNyVnNmV19iczhwMEQ5dlY1OEw3cFNQRUhSMko0VDVVS1puN082RkZ3MjBDbW5KN1N2ZFh4dm1aeU1vT3JGek9aYXdoTzZRbDM5VmNiSDlKRFdkbk5WNjc0?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFVOVzhVVGtDUUlxUGF0SUlIQjdaYlRPazRYMS1zb3NFRUk1eXFSYlRQY2ZvRWFISlFEUWtOQVUydHdzbG9aWUs3c0czRWVVQVRVeFUzLUJIOHJ2Sl8tUGFiZE9YTzFodXc4UjZwTDJnbTZadTdvZU1PQmdPM1RrOUVJY0w5RW5RRGY4a0s1REJYaFlOREFFVXB3MmNZMHJjVk5nQkRYdFh2Z1BsbFFUZHdRYlplenFsbEtUWU9qQnZ6UzRP?oc=5"
    ],
-   "text": "Two oil tankers catch fire after hitting mines in Hormuz"
+   "text": "From Hormuz to Huang, the most mispronounced words of a difficult year By Reuters"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1pmM0VwU090YUNHX2lnTDZMUFBjS3pIZlI3N0lJREVMZ0tBcDBwWS1KTklrSEtJeG81LTNFTjFYRVo1OWE4eXNhdEN1UGZVX1VQUlNOMkhibG1SNmhjNXhIdHVKTE1RSTl6dXBNTTBLcTZtS1lORWVmd2RJQkh0WjVNcUUyMnFRbFpuWWl1c3BPMk44ZXg4WlJpQU55OEF1N0p2TThMbWQ0ZmtMTFZZdVMtcXAzRVNqYkxzZnk3ZGtJZw?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQmtSa24yMHBnS0o0YmFDYzdxOVZuRk5jRGMzXy1yVU1wTVZVQVhNcWFuRllvcHFSaGlVN0pVNGVveDRXZFBHR3V2VDVyU21vMVgxOU51VjFSbnBIXzdEMkROb09paC1BalBPMEFVUmx1bnJYQXRvYm9sbkJkc0J1NGNlRmZFWlNZcmc5a3NyZDVQRzB5clNUak1ELW9lcDlaYUdjeg?oc=5"
    ],
-   "text": "2 oil tankers explode after striking naval mines in Strait of Hormuz, Iran says"
+   "text": "Zimbabwe steps in with 200,000 litres of fuel as Malawi battles crippling shortage"
   },
   {
    "sources": [
-    "https://splash247.com/warren-buffett-and-the-fortunes-of-global-trade/"
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZW1hd29ZRkZBTTU1cWZrZHAtT1piWEJtQUx1WmR4bHpyeDZibTA1R0tMOFZDSWp4Qjc0WVZIQ0VaNGFTNEx0OURJVEItNTItaUM3T3RZSGw2MGVLSUdvSlhreHhLWVhXWkhpTzd6VFdmVmhlUmVsS3ljNjRRWEFCNUVKZ1I4Q3VkQzlSMTV6M3hybGpyR0J6M0Y1clhRWHozTHR5d1c1dXFsOVZoUWtpOTU4UEJiaFZUay13YnpkeU5UQnhvMncwZGw5dVJVT3BMamRrTjZn?oc=5"
    ],
-   "text": "Warren Buffett and the fortunes of global trade"
+   "text": "Russia's oil industry under pressure as Ukraine targets refinery deep inside Tatarstan"
   }
  ]
 }
