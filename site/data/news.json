@@ -1,109 +1,109 @@
 {
- "as_of": "2026-12-06T22:00:59Z",
+ "as_of": "2026-12-07T13:09:00Z",
  "feeds": [
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=oil+supply+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:oil supply",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 100,
+   "kept": 100,
+   "ok": true
   },
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=Strait+of+Hormuz+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:Strait of Hormuz",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 100,
+   "kept": 100,
+   "ok": true
   },
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=%22crack+spread%22+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:\"crack spread\"",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 6,
+   "kept": 6,
+   "ok": true
   },
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=diesel+shortage+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:diesel shortage",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 27,
+   "kept": 27,
+   "ok": true
   },
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=Bab+al-Mandab+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:Bab al-Mandab",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 9,
+   "kept": 9,
+   "ok": true
   },
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=refinery+attack+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:refinery attack",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 36,
+   "kept": 36,
+   "ok": true
   },
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=tanker+rates+VLCC+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:tanker rates VLCC",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 5,
+   "kept": 5,
+   "ok": true
   },
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=OPEC+output+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:OPEC output",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 7,
+   "kept": 7,
+   "ok": true
   },
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=jet+fuel+prices+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:jet fuel prices",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 47,
+   "kept": 47,
+   "ok": true
   },
   {
-   "error": "FetchError: HTTP 503 after 3 attempts for https://news.google.com/rss/search?q=strategic+petroleum+reserve+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": null,
    "id": "google:strategic petroleum reserve",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 32,
+   "kept": 32,
+   "ok": true
   },
   {
    "error": null,
    "id": "oilprice",
    "items": 15,
-   "kept": 9,
+   "kept": 15,
    "ok": true
   },
   {
    "error": null,
    "id": "rigzone",
    "items": 20,
-   "kept": 2,
+   "kept": 5,
    "ok": true
   },
   {
    "error": null,
    "id": "gcaptain",
    "items": 12,
-   "kept": 3,
+   "kept": 8,
    "ok": true
   },
   {
-   "error": "ValueError: not a parsable feed: <unknown>:94:2: mismatched tag",
+   "error": null,
    "id": "splash247",
-   "items": 0,
-   "kept": 0,
-   "ok": false
+   "items": 10,
+   "kept": 8,
+   "ok": true
   },
   {
    "error": null,
    "id": "hellenic",
    "items": 20,
-   "kept": 10,
+   "kept": 11,
    "ok": true
   },
   {
@@ -137,326 +137,742 @@
   {
    "error": null,
    "id": "bbc_business",
-   "items": 55,
-   "kept": 1,
+   "items": 50,
+   "kept": 0,
    "ok": true
   }
  ],
- "fetched_at": "2026-12-06T23:19:45Z",
- "generated_at": "2026-12-06T23:19:45Z",
+ "fetched_at": "2026-12-07T13:15:22Z",
+ "generated_at": "2026-12-07T13:15:22Z",
  "items": [
   {
-   "feed": "hellenic",
-   "id": "3dc746c8e845e782a6a53e1a83be1b95af83c63e",
-   "link": "https://www.hellenicshippingnews.com/tanker-market-gradual-recovery-ahead-for-the-mr-market/",
-   "published": "2026-12-06T22:00:59Z",
-   "snippet": "The MR produvt tanker market could be finding its footing as 2026 nears its close. In its latest weekly report, shipbroker Gibson said that “the Asia Pacific MR market has given back most of October’s gains and is now one of the weakest…",
-   "source": "Hellenic Shipping News",
-   "title": "Tanker Market: Gradual Recovery Ahead for the MR Market",
-   "topics": [
-    "shipping"
-   ]
-  },
-  {
-   "feed": "hellenic",
-   "id": "9802332c9ab5b65a6914056bd34c7e85e76766f9",
-   "link": "https://www.hellenicshippingnews.com/dry-bulk-shipping-capesizes-gained-momentum-last-week/",
-   "published": "2026-12-06T22:00:58Z",
-   "snippet": "Capesize The market experienced a mixed start to the week before gathering momentum in the second half, with the Pacific and North Atlantic driving the recovery. After coming under pressure early on amid limited enquiry and softer bids…",
-   "source": "Hellenic Shipping News",
-   "title": "Dry Bulk Shipping: Capesizes Gained Momentum Last Week",
-   "topics": [
-    "shipping"
-   ]
-  },
-  {
-   "feed": "hellenic",
-   "id": "0a9bd391cbbfc6b409b8989cff3d2423a5599290",
-   "link": "https://www.hellenicshippingnews.com/chinas-2026-seaborne-thermal-coal-imports-head-for-286-mt-as-winter-restocking-falls-short/",
-   "published": "2026-12-06T22:00:57Z",
-   "snippet": "We have cut our forecast for China’s 2026 seaborne thermal coal imports to 285.78 Mt, from 295 Mt in November, because the winter restocking we expected has not appeared. The central case depends on Indonesian loadings over the next three…",
-   "source": "Hellenic Shipping News",
-   "title": "China’s 2026 seaborne thermal coal imports head for 286 Mt as winter restocking falls short",
-   "topics": [
-    "shipping"
-   ]
-  },
-  {
-   "feed": "hellenic",
-   "id": "07232d60adc8806d6debffaf6a3b773f3a739b5e",
-   "link": "https://www.hellenicshippingnews.com/tankers-vlcc-rates-trending-downwards/",
-   "published": "2026-12-06T22:00:56Z",
-   "snippet": "Clean LR2 The TC1 75kt MEG/Japan index edged up by ten points this week to WS1063, with the corresponding Baltic round-trip TCE rising by $2,786 to $312,188/day. For the TC20 90kt MEG/UK-Continent run, the index firmed slightly over the…",
-   "source": "Hellenic Shipping News",
-   "title": "Tankers: VLCC Rates Trending Downwards",
-   "topics": [
-    "shipping",
-    "prices"
-   ]
-  },
-  {
-   "feed": "hellenic",
-   "id": "8b18909b9c27c366d4dcae0938aa5c969f2b8d6c",
-   "link": "https://www.hellenicshippingnews.com/wri-statement-another-delay-at-imo-leaves-shipping-industry-without-the-certainty-it-needs/",
-   "published": "2026-12-06T22:00:52Z",
-   "snippet": "Member states of the International Maritime Organization (IMO) today deferred for the second time a decision to adopt a revised version of the Net-Zero Framework (NZF), a set of statutory global rules that would set a fuel intensity…",
-   "source": "Hellenic Shipping News",
-   "title": "WRI STATEMENT: Another Delay at IMO Leaves Shipping Industry Without the Certainty It Needs",
-   "topics": [
-    "shipping"
-   ]
-  },
-  {
-   "feed": "hellenic",
-   "id": "0f1866c4ff977f9f023446c08e358139c8998019",
-   "link": "https://www.hellenicshippingnews.com/singapore-fuel-oil-stocks-rose-9-in-november/",
-   "published": "2026-12-06T22:00:42Z",
-   "snippet": "Residual fuel oil stocks in Singapore averaged 9% higher in November than in October, data from Enterprise Singapore showed. Changes in monthly average Singapore stocks from October to November: Residual fuel oil stocks up 1.76 million…",
-   "source": "Hellenic Shipping News",
-   "title": "Singapore fuel oil stocks rose 9% in November",
-   "topics": [
-    "shipping"
-   ]
-  },
-  {
-   "feed": "hellenic",
-   "id": "19be99052bd310adcab4deb2c7a019215db09e78",
-   "link": "https://www.hellenicshippingnews.com/europe-remains-top-destination-for-us-lng-in-nov-as-winter-competition-persists/",
-   "published": "2026-12-06T22:00:40Z",
-   "snippet": "Europe remained the top destination for US LNG cargoes for a fourth consecutive month in November as buyers in the region competed for available winter supply amid prolonged trade flow disruptions caused by the war in the Middle East, an…",
-   "source": "Hellenic Shipping News",
-   "title": "Europe remains top destination for US LNG in Nov as winter competition persists",
-   "topics": [
-    "supply",
-    "shipping"
-   ]
-  },
-  {
-   "feed": "hellenic",
-   "id": "d581541d3f9f0bd4b5ea885b6dfd8087fab816f1",
-   "link": "https://www.hellenicshippingnews.com/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify/",
-   "published": "2026-12-06T22:00:38Z",
-   "snippet": "Maritime security risks intensified across the Persian Gulf on Saturday following fresh tanker incidents, as regional powers stepped up diplomatic efforts to end the war with Iran. The United Kingdom Maritime Trade Operations confirmed…",
-   "source": "Hellenic Shipping News",
-   "title": "Iran war threatens Gulf oil shipments as regional diplomatic efforts intensify",
-   "topics": [
-    "hormuz",
-    "shipping"
-   ]
-  },
-  {
-   "feed": "hellenic",
-   "id": "bb8a584182511667c354f3293fb331c59ca0119e",
-   "link": "https://www.hellenicshippingnews.com/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs/",
-   "published": "2026-12-06T22:00:30Z",
-   "snippet": "Saudi Arabia cut crude oil prices for Asian buyers for a third consecutive month as recovering Persian Gulf exports and declining refining margins intensified competition for market share. State-owned Saudi Aramco lowered the January…",
-   "source": "Hellenic Shipping News",
-   "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs",
-   "topics": [
-    "hormuz",
-    "supply",
-    "refining",
-    "shipping",
-    "prices"
-   ]
-  },
-  {
-   "feed": "hellenic",
-   "id": "ee5c544950d26a5e6fc44b8f0d86a0af72c1c13b",
-   "link": "https://www.hellenicshippingnews.com/refiners-after-the-feast-prepare-for-challenges-ahead/",
-   "published": "2026-12-06T22:00:28Z",
-   "snippet": "For refiners, 2026 will live long in the memory, even for seasoned executives. Compared with upstream, the refining vertical is often thought of as low margin and low return on capital employed. Since the start of the Iran war, refineries…",
-   "source": "Hellenic Shipping News",
-   "title": "Refiners: after the feast, prepare for challenges ahead",
-   "topics": [
-    "hormuz",
-    "refining",
-    "shipping"
-   ]
-  },
-  {
-   "feed": "oilprice",
-   "id": "a383aa1a0ebeaf01c1d23bf14c917732fae80be4",
-   "link": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
-   "published": "2026-12-06T22:00:00Z",
-   "snippet": "Imports of liquefied natural gas this year are set to decline in the two biggest importing regions as prices have often become prohibitive as a result of the war in the Middle East. The bad news for Europe: it will have to keep buying…",
-   "source": "OilPrice.com",
-   "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
-   "topics": [
-    "supply",
-    "prices"
-   ]
-  },
-  {
-   "feed": "oilprice",
-   "id": "7bad5ee5b9d1ace96fc21d481b9b055faf47e65e",
-   "link": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
-   "published": "2026-12-06T20:00:00Z",
-   "snippet": "A colder-than-normal winter and insufficient storage plans could lead to higher energy bills in Europe this winter as gas prices continue to rise. While the region is expected to avoid shortages, many countries will likely pay higher gas…",
-   "source": "OilPrice.com",
-   "title": "Europe Faces Its Toughest Winter Energy Test Since 2022",
-   "topics": [
-    "supply",
-    "prices"
-   ]
-  },
-  {
-   "feed": "oilprice",
-   "id": "9e961360fe6aa83b311abe1ec562c7948d6243f5",
-   "link": "https://oilprice.com/Energy/Energy-General/Londons-AI-Boom-Is-Short-on-Jobs-Oxford-Economics-Warns.html",
-   "published": "2026-12-06T18:00:00Z",
-   "snippet": "A boom in AI spending is making London the “engine of the UK’s growth” once again, economists have said, as the country is set to benefit from higher investment than European peers. Oxford Economics analysis has suggested that a rise in…",
-   "source": "OilPrice.com",
-   "title": "London's AI Boom Is Short on Jobs, Oxford Economics Warns",
-   "topics": [
-    "supply"
-   ]
-  },
-  {
-   "feed": "gcaptain",
-   "id": "6974490bccdc1a45a64362d5a1317ea9d3b3fd91",
-   "link": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/",
-   "published": "2026-12-06T16:47:48Z",
-   "snippet": "By P R Sanjai Dec 6, 2026 (Bloomberg) —Adani Ports and Special Economic Zone Ltd. said Sunday it secured approval to acquire Karanja Terminal & Logistics Pvt., strengthening billionaire Gautam Adani’s...",
-   "source": "gCaptain",
-   "title": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
-   "topics": [
-    "shipping"
-   ]
-  },
-  {
-   "feed": "oilprice",
-   "id": "c356e2a8e316f2f072ad6bc7fc63f0e1e8bcea76",
-   "link": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
-   "published": "2026-12-06T16:00:00Z",
-   "snippet": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations on trade through…",
-   "source": "OilPrice.com",
-   "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
-   "topics": [
-    "hormuz",
-    "supply"
-   ]
-  },
-  {
-   "feed": "rigzone",
-   "id": "284d2dbe565b9bb039a1b66d20d0e88537dcf5f5",
-   "link": "https://www.rigzone.com/news/uk_government_endorses_hartlepool_advanced_nuclear_project-06-dec-2026-185241-article/?rss=true",
-   "published": "2026-12-06T11:00:00Z",
-   "snippet": "X-Energy and Centrica have received in-principle government endorsement for an advanced nuclear reactor project in Hartlepool, England, capable of powering about 1.5 million homes.",
-   "source": "Rigzone",
-   "title": "UK Government Endorses Hartlepool Advanced Nuclear Project",
+   "feed": "google:diesel shortage",
+   "id": "267c1322a36bc53d087659d693468400e84f9527",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00b01rSkFvSW1uNDJwd2NqRzNfUlIzdHhoclJ4dmpobmdveHhJUlZFOUZQLWNVYUpYYm9fZTRjZDhQWlRtZWhIbXptbjVFcmUtWmRXWWxqem16aGVaTDJQWE4zRVR2aHl5YUVnc2Vxb1BURG8zeWtfZDJ5YnFvYjQ?oc=5",
+   "published": "2026-12-07T13:09:00Z",
+   "snippet": "",
+   "source": "Apa.az",
+   "title": "Russia faces renewed fuel shortages",
    "topics": []
   },
   {
-   "feed": "bbc_business",
-   "id": "e8cf046a9d1aa9e4e3d4b65c6bcd992ecd19e53f",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo",
-   "published": "2026-12-06T00:04:01Z",
-   "snippet": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
-   "source": "BBC Business",
-   "title": "People going without heating due to 'diabolical' price of oil",
+   "feed": "google:Strait of Hormuz",
+   "id": "ef2dfd68bc1a6798d2d9c994bea51744787a1ac5",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HX2w2UldkTFBkMHNITXctM01wcGYwYnJ5TUh1VnpEelJWRUxwTldMQ3IycWc0Z3VTN2VuTjYyNXgwLURQNlU3ZF85SQ?oc=5",
+   "published": "2026-12-07T13:05:36Z",
+   "snippet": "",
+   "source": "The New Region",
+   "title": "‘Friendly fire’: US to drop term after jet incident near Iran",
    "topics": [
-    "prices"
+    "hormuz"
    ]
   },
   {
-   "feed": "oilprice",
-   "id": "5d14bc638082efc538f95c9e61bcb8ba998c05bd",
-   "link": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
-   "published": "2026-12-06T00:00:00Z",
-   "snippet": "Gazprom expects to open a second pipeline route to China in January 2027, the same month the EU’s ban on Russian LNG takes full effect. On December 1, Gazprom officials announced that the 828-kilometer Belogorsk–Khabarovsk pipeline was…",
-   "source": "OilPrice.com",
-   "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
+   "feed": "rigzone",
+   "id": "519aca35d334ed0ff84693c312d856057dd5e938",
+   "link": "https://www.rigzone.com/news/petronas_to_acquire_30_percent_in_bay_du_nord_oil_project-07-dec-2026-185251-article/?rss=true",
+   "published": "2026-12-07T12:50:22Z",
+   "snippet": "'Following completion of the transaction, Equinor will retain a 40 percent interest and remain operator of Bay du Nord, with Petronas and Shell each holding 30 percent'.",
+   "source": "Rigzone",
+   "title": "Petronas to Acquire 30 Percent in Bay du Nord Oil Project",
+   "topics": []
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "524e5ff65a88e4f227e9286ed06e4bee72daa7b2",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TNmNKTnV1TkhPazZ0cHAtWllkNThfLTZxOXVzX09ObmpJQm1ocnhOZGptV3FVVi1NWGVZRnd2eVoyQ0lGOHJSN1Z6UGh6YjU4YllycHBMTlM4QkljcGFoYV9kZmcyUUHSAVxBVV95cUxNRkd4R1dLSmU5MlFGaDNkbmREYVJVVUxFU3lYMVVwakcxRjVKZ0xYTDA2djBCOGRVc0lJbzdXOUs3UzZXUDNCQklQcGJISmhfQzVwMFlkMEY5Y08wcg?oc=5",
+   "published": "2026-12-07T12:50:00Z",
+   "snippet": "",
+   "source": "Modern Ghana",
+   "title": "Iran ready for war as tensions rise in Strait of Hormuz, analyst says.",
    "topics": [
-    "supply"
+    "hormuz"
    ]
   },
   {
-   "feed": "oilprice",
-   "id": "e163c7169baed4b08698475a283e811c513f353d",
-   "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
-   "published": "2026-12-05T22:00:00Z",
-   "snippet": "The recently announced deal in which a U.S.-led consortium proposes to buy the international assets of Russia’s sanctioned oil giant Lukoil could yield over $3.5 billion for the United States if it goes through, The Associated Press…",
-   "source": "OilPrice.com",
-   "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
+   "feed": "google:oil supply",
+   "id": "e42bc3a7075c645d21ae808a8fc112227ea7838e",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeldqNE8zWlNwa2ZhbW96Yi14b24xU0xXZUtQbGdfaGN0OHgzZmhBLWxtRVhUWEk3S3loQncycWdSaFFBelF0TS1WVHVOX0JDQWhLdTdPQ1lGazBkdHZ1SFpMdlhrZTVlV3k2QkFUaTJvSzdfUmFKQ3VzYzlqUExOZnl0REdLbFNyX3dTXzlZZzJQMlFETHVxM1BfaGNMeDNnTzFCeWxRLXMxUUw1a055RVNWN2tYcWhHQmpDQVNsZlJlSG1uZ09zN0ZR?oc=5",
+   "published": "2026-12-07T12:46:57Z",
+   "snippet": "",
+   "source": "Bloomberg",
+   "title": "Iran Attacks on Ship-Transfer Hub Are a New Hurdle for Oil Flows",
+   "topics": [
+    "hormuz"
+   ]
+  },
+  {
+   "feed": "google:oil supply",
+   "id": "3c94c36a477ade248d54b8c3aaa9cf396133d812",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0pOd256UFFZME9jbk1wZ1J1TjA3WGZHcThmSE1tWVEyLXpLdFViakRTVjh0eVBQbU9HdXhfRGZ3bkdvREJWZ3ZoMGVkVkxnRWJCUnNQajZkcmcyUURRTnMtbHNRTmdBT3U3T1dRWTFWWk13QnMxOEkxcFZQT0FaWWliZFZXVGhYbkE?oc=5",
+   "published": "2026-12-07T12:46:48Z",
+   "snippet": "",
+   "source": "Forbes Middle East",
+   "title": "Oil Prices Up Over 1% On Geopolitical Tensions, Supply Concerns",
    "topics": [
     "supply",
     "prices"
    ]
   },
   {
-   "feed": "gcaptain",
-   "id": "6cca9679625e218a1c2212c78092b6dc62990abc",
-   "link": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/",
-   "published": "2026-12-05T20:44:57Z",
-   "snippet": "Dec 5 (Reuters) – The construction of a part of QatarEnergy’s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday....",
-   "source": "gCaptain",
-   "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
+   "feed": "google:jet fuel prices",
+   "id": "814faf59689b91c6797c5bdb8d0e4c8ae372cc33",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmNXQ2dESldQMTJSeEZ0eEcyTFVHSlUtbUd0NDhaSzdoMDNXd3NqYlRwanIxUDlvalliZWFQOUZpZG1XNjlHZDhSTkZmVGduOGVXMVVEMFZUWGtqNEV5dV9TWUtsR3FOSVh0ckt6VkIyd29xRmtqMDRDcDZndmI3eFZ4OS04TzROOC1CdlpVMG54N2I3c244VmFCU09EemxkeVVMUktkQ3gyOUtCYXExVGxB?oc=5",
+   "published": "2026-12-07T12:45:09Z",
+   "snippet": "",
+   "source": "UA.NEWS",
+   "title": "Israel and US war with Iran deepens airline crisis — Jerusalem Post",
+   "topics": [
+    "hormuz",
+    "jet"
+   ]
+  },
+  {
+   "feed": "google:jet fuel prices",
+   "id": "42299dca82a2c8c633ea01631babf17f689d339d",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JNFZLNENtc2M5aFFXaV9Ca0FLSzlrZndmV2Q0TmY1UF92aFBhbVJyOTE0dnBFOXItYzBhU0JrN2dDdl9pTzhkUGFCZmhsUkpySXlKUEZOd3JhM3o4SXdRZDlSdnBFMnRNNjhWMA?oc=5",
+   "published": "2026-12-07T12:32:30Z",
+   "snippet": "",
+   "source": "The Jerusalem Post",
+   "title": "Iran war fuels global aviation crisis as airlines face bankruptcy, mass layoffs, and flight cuts",
+   "topics": [
+    "hormuz",
+    "jet"
+   ]
+  },
+  {
+   "feed": "oilprice",
+   "id": "bbe895577aca03a2bd3ea17abee732b6c934a7a7",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html",
+   "published": "2026-12-07T12:30:00Z",
+   "snippet": "European benchmark natural gas prices fell early on Monday as LNG flows from the United States continue to point to Europe instead of Asia, in a small relief for the continent which faces winter with the lowest gas inventory levels in a…",
+   "source": "OilPrice.com",
+   "title": "European Gas Falls Below €80 for First Time Since October",
+   "topics": [
+    "supply",
+    "prices"
+   ]
+  },
+  {
+   "feed": "google:jet fuel prices",
+   "id": "f18df419e47f10c3924c9aebce5c569c01a4b61f",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbElGM0JjbjZMNlRTVU1ISEpYQnBrcFBPU1hFdXVCTjFRWkQ4TTFRUFQwUUh0aUQxdWk0UWV4bW94Y2VCLWF4MTdSVFB6VUxObVpvdjc5T2Y2c3RpbVkzSDMwWTFLRWt5aV9Ga3FYaTkzUmlrR1dTLURDWlNtWlhLb3BVZXB2b0R2X1VfUGRPdGQ4UTcxR01YVEFKV21FUjBJSXBVWVBaajFBWHF5b0o2UjE2NzZyamFLajkwTHF0dmhDU2hzLTduLTJtdVliTkNDdDUzWWdwQW9paWxHVVdYcW9uV25SeUhNQk0wOGdsMzM2ZVIyMkd1NlpkMUtCbUdSTnpDNXI2YzZuZGlkcUhScDZUX0RuV3I2NWI5QdIBogJBVV95cUxOSnpFN1N2WExnbUtqOS13S05Pb0hUZ3cwWWN0U2x0NDFuUmdOX2NMUmNYMmtmTWgzN3lqUkVYOG9fU0RFZldpWGIwdDBnNER6SHBXWGFPaldSanZnWWxCMjhidmgySUtrUFFPZS1sQmFZeno5Y3lJLUd0SU83ZjlpUDh6Z19NYmtXbzNSWUhPV2w4SU5SWFYxd1d5UVRLTHFTSjBLY1U2ZjN0aFh0aU9jaFBtUmxBNHBjQnloMXVhbGhLRVdScnB2VzQ0SEdZeUx5dzY3bG1HS1gtQklqYWMxQWt1ZUwwU2pIOVlQLVpCNXJjaHNPTkJyYmREd3dNWGhJZzRXVVhGSmhLUEFJY0NJX3JsUHJ6Q0ZFOTMwdFdGOF9QZw?oc=5",
+   "published": "2026-12-07T12:27:38Z",
+   "snippet": "",
+   "source": "The Economic Times",
+   "title": "Aircraft shortage, rising ATF prices driving up airfares: Civil Aviation Minister Rammohan Naidu",
+   "topics": [
+    "prices",
+    "jet"
+   ]
+  },
+  {
+   "feed": "google:refinery attack",
+   "id": "8c44e0c50f181ec81777448d9c7dc4e46c04cdab",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNREgtdS1IQWhYbHhpYkROblRaeTMyU1FDMFVYcWl5T1d3RWllUlZnZURwMDRneTM0WkdkYUl4Y00xbjV0NVVvUnFBN0tKRkpkR0tkVmd3bFRBNDJMTm1tZEtaUFQ4S2tMRG03YmZINExEazBCM3BKa1ZmSjF1dEhSU3BUakJyNXJvdFN2NVNvUUFuOTlnMGZONVhQV2FEeU01Zi01dEdKSHFmYmtKcXlKU1hQNkc?oc=5",
+   "published": "2026-12-07T12:17:15Z",
+   "snippet": "",
+   "source": "Bloomberg",
+   "title": "Another Russian Fuel Retailer Imposes Nationwide Gasoline Curbs",
+   "topics": []
+  },
+  {
+   "feed": "google:jet fuel prices",
+   "id": "137d2e9474aa5f7fa0457590cff5c3725f29577d",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUhVRVBKOVdLZmxrRkZiRFJ4ZGt1ZDVKQlF4VDkxWDVHZnNTTFdGdV94bUd6MnhIRnc1M0I5ZER1MlY3bDI2TmNoRVlXTXR0OVBVV2lOZExwclBDU1EtZHhYQVVjaV9KTU9Ga2dLdFJOazVEdFRjU1BxSHI1Q2VfTmJBaHNjRVNqLVBSMkdINURuODNyYWJBSw?oc=5",
+   "published": "2026-12-07T12:15:17Z",
+   "snippet": "",
+   "source": "The Avenue Mail",
+   "title": "Aircraft shortage, rising fuel raising airfares: Civil Aviation Minister",
+   "topics": [
+    "jet"
+   ]
+  },
+  {
+   "feed": "google:oil supply",
+   "id": "da5f0da0c7ccc6dfe6ed30d0611e45d70b29fcb5",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJU01ITTNCam1LR0xjS2JUV0d3eXVQdDJmVXFvcVBObXRGMnFKUUM1UUdUQ3JSM3hSa19ZRjZ6S1F0LV9ZNTktMXAydGl6ak9vMEFGWG93?oc=5",
+   "published": "2026-12-07T12:13:23Z",
+   "snippet": "",
+   "source": "Kurdistan24",
+   "title": "Oil Rebounds As Tanker Attacks Renew Supply Fears",
+   "topics": [
+    "supply",
+    "shipping"
+   ]
+  },
+  {
+   "feed": "google:jet fuel prices",
+   "id": "1cb816d4a8b116319fa67a50ce27c78486913834",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lU2dvRzRFZzJnNGRiWXI0SUNqRERiNXM0SW1UM1RkRWVvQld5ci1KVHUzYUFLMnlCNEVfeXo5NTlOcVkwREV1TFBFMm01YmE4cllvS2ZOdHNyUjExbTM2WEpzMl84azZ4TEtiM1ByX2RHNVYtMUlR0gGEAUFVX3lxTE9rSXNOeVlYZlktYm1OaW5FT0d5S3hSSklrS1ZqX1NVSF9aR3Atc1RSVElVVVRNMmVaZkRLSGhPUWRuUmE3QU9CUFk3TU1TSEhMeGItbWJ4a1c2TVcyUE1MaFRpX2tXSG1lUTdMaDkxLXJQS3NqZWJDcVdPSk1LRWtrTWljYQ?oc=5",
+   "published": "2026-12-07T12:10:48Z",
+   "snippet": "",
+   "source": "SunStar Publishing Inc.",
+   "title": "Higher fuel prices take effect today",
+   "topics": [
+    "prices"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "0d21609918541994e94d3437665321eb85aeb6d4",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUExuMnpyeVI3N0VfRUFTWG9ObkkzMnRicDhscmo1ZW8yNFNoVU5hcExJbi1oMTVwX0ZPUnY1cVV4X3ZQYXMtMVVwOG1ldGc1RTBTWnpreGtWUGd5QzY4ei1oUGRoNWJfOGRaa2h0eTFGOV9wSVF5eVV6V2ZLUUx5Ui1tNkRIQ0xKaUdnNGtDLVNPNU5lZEc3QWtmNVBzTnlFb1pVeHhoRkF6N0Y1eWZza1VvR19KdnJnNi1QTGRqWkZseEd0eDA5N3hGaDhaLU5tQ0tyTGdBT1h6REJxaGl2bzdvc2Fvem10d01kRER5UGtieVBDUFY4N3hpRXZiWU5TQzJn?oc=5",
+   "published": "2026-12-07T12:09:41Z",
+   "snippet": "",
+   "source": "Homeland Security Today",
+   "title": "Pro-Iran Video Threatens U.S. Over Strait Of Hormuz Using The Style Of Popular Videogame Series 'Grand Theft Auto'",
+   "topics": [
+    "hormuz"
+   ]
+  },
+  {
+   "feed": "google:jet fuel prices",
+   "id": "fb86679a79187c87cd2d8bd590b0b884aea60488",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLTdNR29wQWRUbnZGc2k3eDdOeHdlajlWMTduMlphdnczVnB1YUlMeUdoR1RQa0hfWmdjeWpxOF83RVdHMTZ5YzNLWVYxT2JkU2xJd0NnVi1QUUFmQ1pCMWgxUW5tc0VhRUJGSHRQU0ZmRllBTW1qVVdKSkdLRjBhaDV0a01rWjQ2SEJXdEFtbHBDQVZDX09LMzVaSFNCZlhFNlRiMVN1UFY2aHZfY29COHVEOGM1RW8yOW96NWFGcGdvSEdHNHF2WmlyNUt5QW4xbWp1b2ROeVZYUkw3RkxZZTQ1UDhkTkRXcGI5cERDT1JSSF8zVXF6WFFmQWZNQdIBgwJBVV95cUxNbmR1VHBYTzNzWEx0TGFPaU5nQUc0RGtfbEdMOVFoeHQxaTduTjlCOTN2UEMtVTFLc0hQbFdKTXJHak5FamVrZ0xSOVY4ZFVsSHRnaGV3dzIteHhudG9GM3BrNlpFNGpkeG03YS16WEtGdzFDTFQ3ZEsxTHdFclBFejM0RTZKMkVDTzZiSEdNRzF3eUJVZW9kWWRIS3k3TW9PRU4waXdLazlTTHF0Si1UbWRpQ1pvZ0daelZGYmR4dVo5MXlyTThsY21yWXZBaGhvSnAyM2RKOTZCTEJ5OVNIYURGejk5YWVCYUFfV1JPQjNaQ0RIcG9fcEpubDZSWXM4Y3g0?oc=5",
+   "published": "2026-12-07T12:07:53Z",
+   "snippet": "",
+   "source": "Telegraph India",
+   "title": "Flight ticket prices rise due to aircraft shortage, high fuel costs, says civil aviation minister Naidu",
+   "topics": [
+    "prices",
+    "jet"
+   ]
+  },
+  {
+   "feed": "google:oil supply",
+   "id": "6ff0014f9044ff93ebb4b01139821242b8d30719",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZU12ZFlLdnF4THkxSUdXSXdYejBZZ0swR2xHQkpnZU9mcFUyRW9TZkd6alVycVJzcXNmMXo4YldqcHlXZW5hLWh5VUVXMlpnaUN2b3dNeVJRb3JOQndKNDlYLVJTdnZIdDFCZDRMaEx0bXBpdmo0OVdydmpFUkF5U0NaaWJqQjBrWEtJT1Utd3kwUk5PWmZfVWpOdFlwUlM0WXAxcm5ZdGVYekF6SE10Z21JdHVWRnhhOTZUcW9PUTk1UGNLZUNWN2lhQzk5WjFSYVRwVGRyZzFVM2xGN3c1dnI3M2l1MUdMVEE?oc=5",
+   "published": "2026-12-07T12:07:46Z",
+   "snippet": "",
+   "source": "Investment Guru India",
+   "title": "Brent Crude May Ease Towards US$70–75 as Global Supply Growth Outpaces Demand: Emkay Wealth Management",
+   "topics": [
+    "supply",
+    "prices"
+   ]
+  },
+  {
+   "feed": "google:refinery attack",
+   "id": "3aa87e59a742bc47d13d83e11d78b87634ce46be",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaC1QWmxJNklIRU1acC1kcXFGRGlCenRHOVQzTm13ejhOUFhiLUFEOTV4TEZNMjltTXl0R1FmaVU3R2VabHNiRXkwRDh5ZFRleE1CRndNdjVtLXV1c3FLZUdhU2VwV0JlMC1yamtXaVVLbDlOQXNrM0N5S2ZnMC1QZUhwSGYtbjJvT3ItNWpVNjh1YmpZNXdhTnc2bkttTzFGZTBnMWllSndsUm5HTjRWZWpGWDc3Rkp0OFRVQVNXMWNZRzV2d0RfeVVMVGYzZw?oc=5",
+   "published": "2026-12-07T12:07:25Z",
+   "snippet": "",
+   "source": "Gulf Business",
+   "title": "Faster payments, more flexibility: What’s changing in Saudi’s government contracting rules",
+   "topics": []
+  },
+  {
+   "feed": "google:oil supply",
+   "id": "bb1d9cd4a0ae2bcf631367b3966d407723487c0b",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXF1UFpmelJjUFZJZVVIRGU2dmh4TzVGeGFYeS1zV1JxenpIRDdTdjUwTURVV2pLeWRURzB0MDNpVk91NmxoVWlmTmNQUkVzS1FjWlQxdllDUko5NXBzaVBJbE13YU9pUk5Ta2xia3dETHdYRXlJSV9ldkpyVWdqX0Jtd20wNExDQkkteE1uSFM3MVdxVFZ5ZmF5LXJCZG1tcVg1Q083ZU51TUlvRFJ5eUg1TQ?oc=5",
+   "published": "2026-12-07T12:05:39Z",
+   "snippet": "",
+   "source": "Invezz",
+   "title": "Oil price today: Brent rises as UAE tanker attacks offset supply glut fears",
+   "topics": [
+    "supply",
+    "shipping",
+    "prices"
+   ]
+  },
+  {
+   "feed": "google:diesel shortage",
+   "id": "c36b8264f21133b1042434db3c617aef3d13e738",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM2hldF82Q1RZaGwxd01MR1FCSDdKQU9uUnAwYnRkZ2VmcndsQ1NfMGZTNWZHZElBajQ5ZFdiSXBPeDh1c3BHVkU0QUJxaFBIMV9CYzRQcllEMW52RF9yblR1Z3RZVjU1LVNnU2RHV0RGZDZEbExER051Umc1bHVFYkc4cmNpV0k3NjVNbGM1UFRSRzUxZV95OGNxc2RWZFJ3aVluNk9UQlJ5N3pXTF9wT1VkcG9ySzJMeVVndC1oZTByMms0ZFhlUmtSSTRVVnh6WE9lQURITU15RnFGTmh4TDROWXdGV0NTRjlyRUZtY2g0UdIB9wFBVV95cUxQYmVHaTJodXVQWDhxN3JMOVMxN0tsUXJpR3lwb0FZcS1pa2RQOEZoN09MSkwxOWdHdmRlNGxzbWU3bzJTUnI4QnJtcDRYVnZxODRoQ1k1YkRDU0N3akZ4aXFZNHFOZHM2Vjh0cE9rMHpwN3VEWk9WNE10QWY1QUdNVXVCUU83d1pyaEg5bnc2TXd1VnhnbmlmajZJeEN2Z3pwcGhCdXlHaXVuVlRqTFVyeVdWRG5sa3FvcndpNTl6WjNaelBmUDBXbjVxOVB3QnRnOTJJYmJGOWxJaDZxVC1OYTdMSzZZWmJ4czJCODg3RC0zenpocGtN?oc=5",
+   "published": "2026-12-07T12:01:00Z",
+   "snippet": "",
+   "source": "The Times of India",
+   "title": "‘Higher demand but shortage of aircraft’: Aviation minister on rising airfares amid Gulf crisis",
+   "topics": [
+    "hormuz",
+    "jet"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "81310989478f11182c5023f8ab3b9900201f0376",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVnBEVlNGQXp6U3E5RHAtV28tM000SjVaaTlMYlRLRDlyT283d0dwb3ZmVFZlbjRGWWtNRG5ZR1FxS1RkdXUwbU5yM1Z4enF0akFOaEs2RHB4SG9ibmpTbHZrWVk5My1qVjREM1k1MkxIbHprVjlPWllab0VjOEwwU3NCQS04MVpTNnY3eGdtb0x5cGRtZEFuMWo2NFlkRnZNN0ZlX2N3V2QtR2hIemgweEQtSHpZR0VKNWFLWGNZRmVVUlpxUzRfbdIB3AFBVV95cUxOZEZaTHdFcTR5VjRkT295Slg0WFJIY01uVzg2THRucmRZc21qaENGamxCRkZYX21NRzVCSzVKTk9SLXJULVh3Ui1yTldGcnZZT29WVFNfWXhacDFXeTRyUWFkdmdxTVEwU0dVdllWNktxQTcwVWFJZFVGSzhoVFpiTFlXVW8zOEFWNmdabXBHdjN3VGlWbmNwalA5TWxlUHRQMEdsb0U2eTl2cnUzQ1d2bTN6SlA3eHFzeFlIS29JOEFLem5vTnEyMFEwQlVMamNFVGxrWTVJdVE5T0Nr?oc=5",
+   "published": "2026-12-07T12:00:00Z",
+   "snippet": "",
+   "source": "Cleveland.com",
+   "title": "A US fighter jet was just shot down near Iran. You won’t believe who pulled the trigger",
+   "topics": [
+    "hormuz"
+   ]
+  },
+  {
+   "feed": "splash247",
+   "id": "de4d980747ea47e9c1f824a6a456e2babdfa81b4",
+   "link": "https://splash247.com/weatherford-expands-subsea-intervention-deal-with-petrobras/",
+   "published": "2026-12-07T12:00:00Z",
+   "snippet": "US oilfield services firm Weatherford has secured an expansion of its existing subsea intervention contract with Brazilian state-owned oil and gas giant Petrobras. The contract amendment adds simplified 10,000 psi subsea intervention…",
+   "source": "Splash247",
+   "title": "Weatherford expands subsea intervention deal with Petrobras",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "google:strategic petroleum reserve",
+   "id": "6bd89957ff0f26127334be0cedfc357721841fb9",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTnhQWE9vT2xEcl81aV9KNG9CZUR6SFpwbVhIa0RobmIzLW8yVjFjSkFOVm1JUE1pM2lVT0NrUnRXNmZPS2x4ZnpxRWZKQllpOEFuckdzb1JLZlFINVdTUGw5aTVxdmxEQ0F5MlIxMXZoaVdfelEwajcyRC1sQmEzaGxHeVdfc3FkdkRJQVJkcmVaQU5zOEhaU2pNTVdtcEFOM211LWFvQS1hUjFLRUdVLTNJdkh4TUFQaWtOQjVqRkdSUDlNV204X05LY9IB0AFBVV95cUxQVXJIbkdudEMtaW13WXJQTEU1SDZpYXB3a3lpaGtXek1sTFh1R2JnNmxnWnhKYlJyaFhuMEFUbnNwTUM3VEJnWmFxSm5GVVpRMWs4U19WOUdmSFZ5TGFnQlJaMzBLV2dHVjRfMnVYN1JYVDl3aGNhdUFBaFRoM3YwVWNuY1pfUjN2a0YtM0QteFNSbFVJNkdUQ29UWktNYUZQN2FDZ1JDN3lQTXEzM3VFNTFiR3lRNkhwalBOQ0diZWRCSG8wZ05zRXdVRlgzZGJL?oc=5",
+   "published": "2026-12-07T11:56:06Z",
+   "snippet": "",
+   "source": "Moneycontrol.com",
+   "title": "How India weathered the 2026 oil shock and key priorities for 2027",
+   "topics": []
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "ae4ed5950851469d043a603c6a35fe31673b9a21",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSWJaTWFITVZoNTVSSGlpZUYyOXFFTDlRNWhrUWZGNFpEa084bENlRktTZkFnT2xWdXRXR0VjMkdQU0hvczRsaENkX3F5c1BfRE8tZGxXZWZBSzR1?oc=5",
+   "published": "2026-12-07T11:54:56Z",
+   "snippet": "",
+   "source": "houseofsaud.com",
+   "title": "Iran Hits 5 Tankers Off Fujairah, Strait Of Hormuz Bypass",
    "topics": [
     "hormuz",
     "shipping"
    ]
   },
   {
-   "feed": "oilprice",
-   "id": "0a7e47744dbbf2da5c2224ad8113e34a20882e91",
-   "link": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-   "published": "2026-12-05T20:00:00Z",
-   "snippet": "Iran is facing an energy crisis in the lead-up to the winter months following over half a year of United States naval blockade at Iranian ports and strict sanctions on Iranian energy. The U.S. moves have hit Iran’s economy hard and left…",
-   "source": "OilPrice.com",
-   "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
+   "feed": "google:diesel shortage",
+   "id": "67c0695ce9cc458b755d62022a9a3cde8a483a8e",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb21QVlRVZkRXNExPRXE4b2hja28tckwwb0VFNnowM1luZjJkLU4ybm1UaThWclZxRzd1LWxCangwd2pNSlE5YXd0SWtzRDRGZkpaRGdvWHN4eHVvMmJiMThVRTRsOGk5Z3EwVjVwUk1iSWZEUHdpRXlLUldkdVRqMzRTT1J3NkFaSTAxczhCR28xSWdGcVVFTjdlNGJLUVpBSU9PM2g5eHY3UGJ5OHlHRTdBRURiOGhMU3BFRWs1QU1NM0tha0tlRXgtb01YQWtzazNjMlhvT1ZTX2s5aXlmNlBR0gHnAUFVX3lxTE9sNXc4V0J3eGtxVjh5YVZBMEtOWTREeEY0dGxGdWVXN1dmcDNwdW5uV05zQTZ1bjZLY1dtNlJtcW5YU1JFNE5ac0FfdlR1TmVKZmMzVk5QbTJab213c1JneXg3TWdjbnNUREc3SVVHRHR4MV80a19FNE9Pd3J4NEZNdXd0LUpZNlR0SmppeUNIdEJBXzBPMVAtZ0xodml0b192ZTNVY0ZuMXhIRDcxSU96djdVYnJacVoxdEgwQnpLQWliYVM5TjgyblNuZ3kzWjBLaFdIUDRZdTBldUY3azBTYWxWM2phOA?oc=5",
+   "published": "2026-12-07T11:52:00Z",
+   "snippet": "",
+   "source": "The Times of India",
+   "title": "Blood shortage hits thalassemia, emergency patients at Sasaram govt hospital",
+   "topics": []
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "88e65d6286bc8ea9a56c5e22812570393a991e3c",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdy1zU01Vdmp5NjYzcVNGLXpUOGhuZTFYMk5oc3lTNTN1aE11dURKbzZtOUpUSjRqR0ZmaUh3M2tpSC1fVDhteTlaUUpMY2owSm5HWWZ0U1lWRlY4c0ItNjAzNzVDc1IzbVVMb3NoX0h5OWNUWExQRDhlNk9ZYmtGUGJDVlptaTZJ?oc=5",
+   "published": "2026-12-07T11:48:39Z",
+   "snippet": "",
+   "source": "Marine Insight",
+   "title": "Qatar Loses Billions As Strait Of Hormuz Disruption Delays North Field LNG Expansion",
    "topics": [
-    "hormuz",
-    "supply"
+    "hormuz"
    ]
   },
   {
-   "feed": "gcaptain",
-   "id": "5fd343355ac22d0db1235ffdb6b2fdcc4f922280",
-   "link": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
-   "published": "2026-12-05T18:04:57Z",
-   "snippet": "DUBAI, Dec 5 (Reuters) – An unidentified projectile struck a tanker 18 nautical miles east of Fujairah in the United Arab Emirates, causing a fire that has since been extinguished, the United...",
-   "source": "gCaptain",
-   "title": "Tanker Struck By Unidentified Projectile Off UAE",
+   "feed": "google:Strait of Hormuz",
+   "id": "deb3e94d00cd7aefb7ce2e3a419e922027c0fc98",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUE53dVFXOGZsZnRQRThiYTdUbjlQdHN6R0lBMTdRcmNEaExubllLamtWSDI3eVF5N3Q2Z3NvVHI3UnRxRjlmbG1kanlSemh0WFpiRzcwTGx3X0wzMmRJa2t5WE9ac1lMSnh5QmxuVmFmNndIUmFsS29HWlhZMnFyYzlJR1R0NU1NUGx3UUdoTEkyT2ZTT3MwWDY4Nk0xNERLU2lUc2pXTnM5WVUzUk5Mc2pGRmphUQ?oc=5",
+   "published": "2026-12-07T11:45:00Z",
+   "snippet": "",
+   "source": "The Independent",
+   "title": "Trump ditches the term ‘friendly fire’ after US jet downed over Strait of Hormuz",
+   "topics": [
+    "hormuz"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "f7846af0ce044ee0d43a305c3911308b43a03b0c",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanVGbUQ3emJKclJqNmhQLUVDMlUwaENXaVNHYU83SkdCYVFEMjZ6M0ZzR3JTNUFZSlNvUWo3NEphTUhqRzBDWnNwaGpOWkJvcjBmeGJTdGYxak96OGN3SlMwV2RXek8xdDB6QzJGM3gxQVJ3MF9YaTdLV0s2cjhsZA?oc=5",
+   "published": "2026-12-07T11:43:34Z",
+   "snippet": "",
+   "source": "Marine Insight",
+   "title": "Iran’s Navy Reports Tanker Hit Naval Mine And Caught Fire After Ignoring Hormuz Warnings",
+   "topics": [
+    "hormuz",
+    "shipping"
+   ]
+  },
+  {
+   "feed": "google:refinery attack",
+   "id": "6e6b00805917aa8cc447ca9ccd2c52d4b427cc3f",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlTVIzbjYxRm9aem1nTzBUT2NEX1o5NUZrQXhHWHVfNzNRczZGQWx5d0daT1YwdjFfMTJVUEZJUzZobWVVY2FRTmRyMVB1NGlFQUUwcDl6SzVGalBLbW5iT1VqRFdpN2M3UHZkNUctQ2stQQ?oc=5",
+   "published": "2026-12-07T11:41:28Z",
+   "snippet": "",
+   "source": "Limapagi",
+   "title": "Houthi Drone Strike Damages Riyadh Faisaliah Tower",
+   "topics": []
+  },
+  {
+   "feed": "google:refinery attack",
+   "id": "3fcf5f2919e55a575bd1bd485140979420588b0d",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONnNCZ2YxbTZocUttTDNTc0pLQnFBWmVOTGlVaVI1NmgxQ1F3YS1POEd0MXFDMXJFcUhobllNUV81d3J3OHZfRHIyaWQ3NENJYmR3TTZMdThhUTV3NDhmeFZWSnBnaE1WRkd3WWRSZXIwQXg1Rk9yTXZBT0ZGMC05VV85bXNJRDBOVjBXMg?oc=5",
+   "published": "2026-12-07T11:41:10Z",
+   "snippet": "",
+   "source": "Marine Insight",
+   "title": "Indian Tanker With 33 Seafarers On Board Hit By Unknown Projectile At UAE's Fujairah Anchorage",
    "topics": [
     "shipping"
    ]
   },
   {
-   "feed": "oilprice",
-   "id": "59614a45dfa9e62a1f2ef2b33c23771ceaffa9ee",
-   "link": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
-   "published": "2026-12-05T18:00:00Z",
-   "snippet": "The world’s oceans hold an unfathomably vast amount of energy potential. At a time when the world’s energy assets and planetary boundaries are being stretched to their limit by the artificial intelligence boom and continued economic…",
-   "source": "OilPrice.com",
-   "title": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
-   "topics": [
-    "supply"
-   ]
-  },
-  {
-   "feed": "oilprice",
-   "id": "4299be74f687f8b61d5b5b89152316d6b6c5f2f2",
-   "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
-   "published": "2026-12-05T16:00:00Z",
-   "snippet": "President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development. Over the last two years, Trump has tried to restrict the deployment of green energy through…",
-   "source": "OilPrice.com",
-   "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
-   "topics": [
-    "supply"
-   ]
-  },
-  {
-   "feed": "rigzone",
-   "id": "ee7ffa47a59eaa12d53b8a9766df877c185ba384",
-   "link": "https://www.rigzone.com/news/wire/key_ingredient_for_canada_pipelines_climbs-05-dec-2026-185244-article/?rss=true",
-   "published": "2026-12-05T12:00:00Z",
-   "snippet": "A crucial ingredient used in shipping crude oil by pipelines in Canada has risen to its highest price premium since April.",
-   "source": "Rigzone",
-   "title": "Key Ingredient for Canada Pipelines Climbs",
+   "feed": "google:oil supply",
+   "id": "67c9c5bb81b3417a3215612f30b680021b8f000f",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYl9MNW1vZTJ1TDF6ZE53MXpfQTQzRjhCWERZUzF4eE9JX3dfX0lPM1NvNHNIc0syUExWNlhFOWxoa1lDVTBsNHVtSFVMRkthb2FjOHlkZkUwZ1FaWjZIcU1SVnpUd0xpRjdJOEZvX0pFd3AyUUNnUzF0ZWZQSmR3OVMtZjdZZDM1LW95NTlncl9lRUFZNkROQ0ZFMjRoekstSGVkQmNMUVh3Q3MzVU1iUlNDY3k3X0E2ay1lZnQ1aktTSzc3VVIxRHFxM3pULXprekVoVmRB?oc=5",
+   "published": "2026-12-07T11:35:33Z",
+   "snippet": "",
+   "source": "Kotak Neo",
+   "title": "Brent Crude Oil Price Rises as Fresh Tanker Attacks Renew Concerns Over Middle East Oil Supplies",
    "topics": [
     "shipping",
     "prices"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "1f41165d48e379d21ce411868e666085eda7a530",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYU9EUnFlWUp0SXdPQlFfRC03MVlZMDBVNmNzc2VITGpmMUZNR1Y5Nnp0SFoxNzhOdUc3TUJDcktub3Z0ZHpUX3RmTExxQUh2cmM4ODdDNzJSYkx6aVVIWk1FSlZkN0tjbFhjZ0ZCcUJBekZFNmR1UVRtYm40LTd5dldVbjNqTGNTZF82MDN4bk5NaTFkNmxrLWtiRU54VGdxODgxWTBsdHFLT1p4UjVGcTM4NXE1SkttV0RlSzE0S1ZwSzJxTlJHZE9B0gHKAUFVX3lxTE9hT0RScWVZSnRJd09CUV9ELTcxWVkwMFU2Y3NzZUhMamYxRk1HVjk2enRIWjE3OE51RzdNQkNyS25vdnRkelRfdGZMTHFBSHZyYzg4N0M3MlJiTHppVUhaTUVKVmQ3S2NsWGNnRkJxQkF6RkU2ZHVRVG1ibjQtN3l2V1VuM2pMY1NkXzYwM3huTk1pMWQ2bGsta2JFTnhUZ3E4ODFZMGx0cUtPWnhSNUZxMzg1cTVKS21XRGVLMTRLVnBLMnFOUkdkT0E?oc=5",
+   "published": "2026-12-07T11:31:29Z",
+   "snippet": "",
+   "source": "Free Press Kashmir",
+   "title": "US aircraft mistakenly brings down American F-16 near Strait of Hormuz, military says",
+   "topics": [
+    "hormuz"
+   ]
+  },
+  {
+   "feed": "google:diesel shortage",
+   "id": "7b0c3d6e6186496fbdc6fa5b8ca04b01c972e665",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNXMtMTB0RXVrTGpwNGtfSjZoZlhuSGhCTm5GNTZ4Smdad2RpYTAtMmRvVGotUmdGbmZMTWQ5NW5BWUZHQ2tJOWh2dWg3MUI0d1Qwc2hqNkFXZ1pUbGw2cnlzWEI5TGlLLU9nb2tNZ3JVWE05ODhPU2kwQ1l2MEh1V2RCOWZTMlVQWmNuTG9CMmhkT19FcjRFRlZ4QnlYUXJhM2E2Uk9FQ2tvUQ?oc=5",
+   "published": "2026-12-07T11:29:00Z",
+   "snippet": "",
+   "source": "UA.NEWS",
+   "title": "Tatneft limits gasoline sales to 50 liters in Russia — The Moscow Times",
+   "topics": []
+  },
+  {
+   "feed": "splash247",
+   "id": "87a2c06dc4fc604c02bfdd2beea80192bc3eca7a",
+   "link": "https://splash247.com/shippings-green-lull-is-a-gift-to-owners-who-use-it/",
+   "published": "2026-12-07T11:27:00Z",
+   "snippet": "Wolfgang Lehmacher and Mikael Lind write for Splash today. In 2022, we interviewed contributors from 13 companies and public enterprises, five international organisations and a university how shipping’s decarbonisation might unfold. Most…",
+   "source": "Splash247",
+   "title": "Shipping’s green lull is a gift to owners who use it",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "37ecbbff1d4eb54c7ceb6ae5ca14b86b5bfea9b0",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnpac01OWkRXVktNeEY2N2h2NE5ldlNDd1U3R2s4UlNIUUdURGxQRFRPSGZYWDFuNmdGMTQwOGltRDhEcmdEQnBjWFUzWjEtb3hpU0xhZWxIR2lNTHhvaG1hMXFHUG0zODY0dGZTUWM1VEExb0U3dEhHQl82bXdLOGdYTUduaFM4Zlo0eURR?oc=5",
+   "published": "2026-12-07T11:26:43Z",
+   "snippet": "",
+   "source": "energynews.pro",
+   "title": "Brent tops $92 after fresh incidents in the Strait of Hormuz",
+   "topics": [
+    "hormuz",
+    "prices"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "f308cdd67476ff74a9fe401edcecb023a27219e9",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONnpZSjhOeHZHZWZqem5keDY3NERrWUJSYUNzM2pqNzRaRDdBRUZKWWFhZTBIaDA4RjNfcW1yb0dhemZjQlpnNVBLRERabTdreU8zTlBjRE43TjJYbml1UmViQ1NhVXVKZVl2NDNiU1FaTk9TbmhoYTZIa2ZtektCa2tYNmdkTXlCVjZIaWlNLVpTQXlUN1MtRFBiaXdNeGVkbUNJTmExU2stSUtxYjdhMnliQXF6OWRqcUpWcnk4aGpZaHV3VU9Zd3RiUTViVWYzckMzbmhweld4TUs3djZzUnNxSjc4MUh6TXc?oc=5",
+   "published": "2026-12-07T11:25:37Z",
+   "snippet": "",
+   "source": "NewsCord",
+   "title": "Iran Foreign Minister Abbas Araghchi Says US Must Meet Seven Demands Before Hormuz Reopening",
+   "topics": [
+    "hormuz"
+   ]
+  },
+  {
+   "feed": "google:oil supply",
+   "id": "20433caa06af9bbbea8fc16df6d23159348859fa",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTJteHRiOFFSZU85ak5IcXJiNVg0MmtNWldlTWx5RmxPbEdyTXJOdlVBWTRBZVk1TzlEd3NQSlhmNjF4UC16eERBc3ZJSDZla1BtTTRfVFU5akdYQWRvSDk5enpHUEh4YVpwekptS3lCd05CMVZRMDdKdV9VaV9fTC1TQW0tZk96dDJHOE45RzdKRmJSel9UN3NJcFozcjM5dlZjQ1d4Ym1zZm8tcHkySkJOd2ZFdlU?oc=5",
+   "published": "2026-12-07T11:25:00Z",
+   "snippet": "",
+   "source": "EnergyNow.com",
+   "title": "Oil Prices Rebound Nearly 2% as Fresh Tanker Attacks Renew Middle East Supply Concerns",
+   "topics": [
+    "supply",
+    "shipping",
+    "prices"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "b02e21642875bc8ac6e7e64cad42084497601f79",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nTEJJZ0tHMmRpdmxpd0NHQlV5WWxTZkZGUmxwajBuVy04ZDRUeDB3bWI1bkREUFo5ZlB1dFRjRW0yV1BuY3FFWVU0eWx4Xzh2Z1hyQndFcVJHcTEtY0FWSXFB?oc=5",
+   "published": "2026-12-07T11:23:00Z",
+   "snippet": "",
+   "source": "Global Times",
+   "title": "What the Hormuz ‘incorrect targeting’ incident reveals about US military",
+   "topics": [
+    "hormuz"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "87400e4b5bba47ae43b147e72f04ba4ced93bbf4",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0NGZmM3Z2tMSGw5ZnYxX3NSbnViTmcxNnlQV3M2OEtVTTBQMzhvTkJhZVZRbllZRVFWelVHcFd0WEl2YmlUSDB0UWNwQUpjU0FGelNNcFhiWDV4aVZ5RW9MS1ppcFJ4NGFOVUZ4b2trd3dfYjJleDhxSmFTVHdxT3YxN0p6eHMtMEUwX3hrZWpBUGZwUE1LZXYwN2kyenpIZ3NoeUJmaw?oc=5",
+   "published": "2026-12-07T11:12:48Z",
+   "snippet": "",
+   "source": "Breakbulk.News",
+   "title": "Saudi Arabia’s Salman Canal Could Bypass Hormuz, but Would It Simply Shift Control?",
+   "topics": [
+    "hormuz"
+   ]
+  },
+  {
+   "feed": "gcaptain",
+   "id": "c024897ab9e409e62f7c0a59e2a5ada6bee316ac",
+   "link": "https://gcaptain.com/msc-buys-former-newnew-polar-bear-vessel-with-arctic-and-baltic-sea-incident-history/",
+   "published": "2026-12-07T11:04:42Z",
+   "snippet": "Mediterranean Shipping Company (MSC) has reportedly acquired the 1,638-TEU container ship Belle Aries, formerly known as Newnew Polar Bear, a vessel with an unusual history that includes multiple voyages along Russia's Northern Sea Route…",
+   "source": "gCaptain",
+   "title": "MSC Buys Former ‘Newnew Polar Bear’, Vessel With Arctic and Baltic Sea Incident History",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "google:diesel shortage",
+   "id": "8ce5bf62c453dd7295f458949894b09b0c5e42bb",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83YTdleDJscXpJSjFuSHl2WVVYeUpDaTdaakQ4bGU1bHN4U0tGOEltck9CanFEWFRjQkNrTXJYYlVBS2hXMFpLVzdrOFowODlUdUF1akFkX3JMVkkxbWdPV3dOSk0tUHRCSDBVMA?oc=5",
+   "published": "2026-12-07T11:04:18Z",
+   "snippet": "",
+   "source": "cwibc.co.id",
+   "title": "JPMorgan Upgrades OMV on Diesel Exposure and Cash Flow",
+   "topics": [
+    "diesel"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "e2d79b2a4388e866d6a6fa7f2fc749a2ef55dede",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXprZ1dHYlhrRmUwdDZCQ084R2RQSkZ6TVNEVU5xSmlLMmFQX1hFS04yT2lTd1JWUzhzN2p5V1E1T2xnb1ZLeERNeTc3S1BOTVl2Q3VWaUV1RWoxdHBjMzhFUnBHc2x2ajBqQzVLZ2phSnVnTUtHQ2xTUjJza1A5bGpfNkZTcDY4UTNHX05FbTJ4VzRzZ1lrYWlyUW4tSVJwZ2I4TDlWdjlEWUw0cmZmMDAxVFFNb0dnMnE1TTNn?oc=5",
+   "published": "2026-12-07T11:03:45Z",
+   "snippet": "",
+   "source": "TradeWinds News",
+   "title": "Iranian attacks on Hormuz shuttle hub threaten to shake up VLCC market",
+   "topics": [
+    "hormuz",
+    "shipping"
+   ]
+  },
+  {
+   "feed": "google:diesel shortage",
+   "id": "d13c999c19a02b3a993624aeab17cce9db2182d1",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NajdXSjFpX3VVRzJtSTNxbFhlYnp6SUI3OHdFNXlZcTh3SzM3aWNSVkpmdzU4UFNrMWNZOHc5R3NkYzktRU1RYm1pYm1oZkdQWEZtY0RNVkpzU1plVV94Wk9UTXE?oc=5",
+   "published": "2026-12-07T11:03:24Z",
+   "snippet": "",
+   "source": "Demokratis.co.id",
+   "title": "OMV Shares Rise as JPMorgan Upgrades Stock to Overweight",
+   "topics": []
+  },
+  {
+   "feed": "google:jet fuel prices",
+   "id": "301bddd2c09d23c5409b55a3189b817905a968a6",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTm9YNDZNaU40OGotZGNIeG1pVUdCTVFvaDhyRzZuQ0JBRFRSYVR4bUpCQ09yX0NaUUxaSVViWS1oNGg1OVhuRjhKbnNoenZSTTIyS0dhbm90UXlHNUZxY0NUQnVmT2ZvTVlWVGE0dnpCQlROZ2pjNG9Tczd2OE5Vdk9xYVl6V0ZwaEZPazE5VXUwenFkbGF5UE1wYlVtTVZvTE9zWXZGNGtJclMzdGV4VDA3OWwxeTFwaGl1SHRxZ056SkNEUmgzZEdwVHRXQQ?oc=5",
+   "published": "2026-12-07T11:01:59Z",
+   "snippet": "",
+   "source": "Reuters",
+   "title": "COMMENTARY: Asia's refiners battle for profits as high fuel prices can't offset costs",
+   "topics": [
+    "refining",
+    "prices"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "1cf9c825ab68f05f1d6c6250aab95de0259debfb",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVQ0RDJSOWhxak5oZnRyWEFVNE9DcWVZSHdUd3pmb2ZGRjdLUnhJOXgwLWJGRWFUNWt6UFJxQVN3UWMySUoxaU5uUDhyR19xUVZiVTM2N2NmV3dURm45cGxxRjJMMkNQSEZGN3Rnb2ZJaVZ1TkZJNDlqUmZRQ1B5NzZraXlPbThXU2c?oc=5",
+   "published": "2026-12-07T11:01:40Z",
+   "snippet": "",
+   "source": "energynews.pro",
+   "title": "Iran Says Mines Set Two Oil Tankers Ablaze Around Hormuz",
+   "topics": [
+    "hormuz",
+    "shipping"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "9c138591bd8c507afa45621e39e7b6b1bfeb66d9",
+   "link": "https://www.hellenicshippingnews.com/lng-shipping-market-under-pressure-2/",
+   "published": "2026-12-07T11:00:59Z",
+   "snippet": "The LNG market remained under pressure this week, with December getting off to a quiet start amid limited firm requirements and continued weakness across both basins. The Atlantic remained particularly subdued, with increased competition…",
+   "source": "Hellenic Shipping News",
+   "title": "LNG Shipping Market Under Pressure",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "ffd64df0ad43cf018ee1b692cf3c005f20bc437f",
+   "link": "https://www.hellenicshippingnews.com/the-risk-that-shippings-transition-will-be-driven-by-a-patchwork-of-regional-regulation-has-increased-as-the-imo-defers-adoption-of-the-net-zero-framework-for-the-second-time/",
+   "published": "2026-12-07T11:00:57Z",
+   "snippet": "The IMO’s 85th Marine Environment Protection Committee has deferred adoption of the NZF for the second time and has concluded without a draft legal text. The earliest date that a new IMO policy could enter into effect is now 1st January…",
+   "source": "Hellenic Shipping News",
+   "title": "The Risk That Shipping’s Transition Will Be Driven By A Patchwork Of Regional Regulation Has Increased, As The IMO Defers Adoption of The Net Zero Framework For The Second Time",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "552b549cd53bced874cbb5f71b39d3281bac372c",
+   "link": "https://www.hellenicshippingnews.com/proposed-changes-to-imos-net-zero-framework-threaten-progress-on-shipping-decarbonization/",
+   "published": "2026-12-07T11:00:55Z",
+   "snippet": "The International Maritime Organization’s (IMO) repeated delay in adopting the Net-Zero Framework (NZF) leaves international shipping’s decarbonization pathway uncertain. This raises serious questions about whether the sector will meet…",
+   "source": "Hellenic Shipping News",
+   "title": "Proposed Changes To IMO’s Net-Zero Framework Threaten Progress On Shipping Decarbonization",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "f44f9bb5df85703b75aba7ce00e846666586f18b",
+   "link": "https://www.hellenicshippingnews.com/status-quo-at-the-imo-work-continues/",
+   "published": "2026-12-07T11:00:51Z",
+   "snippet": "A global agreement to regulate greenhouse gas emissions from shipping has once again been postponed. Member states remain too far apart to reach a deal. Talks will continue in 2027, giving some grounds for cautious optimism. It remains an…",
+   "source": "Hellenic Shipping News",
+   "title": "Status quo at the IMO – work continues",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "8c7a02e239ae3c6cd06f8806e9820bf63a1b8388",
+   "link": "https://www.hellenicshippingnews.com/rising-steel-costs-cheaper-chinese-ships-rock-koreas-shipbuilding-industry/",
+   "published": "2026-12-07T11:00:47Z",
+   "snippet": "Korean shipbuilders are facing a double squeeze even as their combined annual operating profit approaches 10 trillion won ($7.53 billion). Steel prices are rising as aggressive pricing by Chinese rivals is driving down the price of…",
+   "source": "Hellenic Shipping News",
+   "title": "Rising steel costs, cheaper Chinese ships rock Korea’s shipbuilding industry",
+   "topics": [
+    "shipping",
+    "prices"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "d29da7bffc4aa016d25e6c29396f5c7588686eda",
+   "link": "https://www.hellenicshippingnews.com/ara-fuel-oil-stocks-dip-3-in-december-so-far/",
+   "published": "2026-12-07T11:00:45Z",
+   "snippet": "The ARA’s independently held fuel oil stocks have averaged 3% lower in December so far, compared to November’s monthly average, according to Insights Global data. Changes in monthly average ARA stocks from November to December (so far)…",
+   "source": "Hellenic Shipping News",
+   "title": "ARA Fuel Oil Stocks Dip 3% In December So Far",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "16052bd073ba554ccaeecdccc23c71caf4d81fbd",
+   "link": "https://www.hellenicshippingnews.com/canadas-crude-exports-to-china-hit-record-on-venezuela-supply-shift/",
+   "published": "2026-12-07T11:00:41Z",
+   "snippet": "Canadian waterborne crude exports reached 1.03 million barrels a day in November, marking the highest level recorded yet, according to S&P Global Commodities at Sea data on Dec. 3. November’s volume rose 20% from October, with China…",
+   "source": "Hellenic Shipping News",
+   "title": "Canada’s crude exports to China hit record on Venezuela supply shift",
+   "topics": [
+    "supply",
+    "shipping"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "d8dc173650c14d6b639becc1dbf81a8829e22d65",
+   "link": "https://www.hellenicshippingnews.com/oil-prices-rise-after-two-day-decline-as-gulf-tensions-persist/",
+   "published": "2026-12-07T11:00:29Z",
+   "snippet": "Oil prices rose in Asian trading Monday after falling for two consecutive sessions, as renewed hostilities in the Middle East kept concerns about potential supply disruptions in focus, offsetting pressure from expectations of ample global…",
+   "source": "Hellenic Shipping News",
+   "title": "Oil prices rise after two-day decline as Gulf tensions persist",
+   "topics": [
+    "hormuz",
+    "supply",
+    "shipping",
+    "prices"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "186e83687be1bad277280ad7cf70e5744c85ee0c",
+   "link": "https://www.hellenicshippingnews.com/wood-mackenzie-maps-8050-permian-barnett-and-woodford-locations-as-operators-move-to-development-scale/",
+   "published": "2026-12-07T11:00:27Z",
+   "snippet": "Latest analysis from Wood Mackenzie maps 8,050 Permian Barnett and Woodford locations across the Midland and Delaware basins, representing the most significant expansion of Permian inventory runway in a decade. The deep Permian divides…",
+   "source": "Hellenic Shipping News",
+   "title": "Wood Mackenzie maps 8,050 Permian Barnett and Woodford locations as operators move to development scale",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "9dd28a80212c47432324ddb5a7089bab7dd8efbc",
+   "link": "https://www.hellenicshippingnews.com/u-s-blockade-could-wipe-out-irans-oil-revenue-by-year-end-cia-chief-says/",
+   "published": "2026-12-07T11:00:25Z",
+   "snippet": "Iran could lose its entire oil revenue stream by the end of 2026, CIA Director John Ratcliffe said Saturday, as mounting economic pressure threatens Tehran’s financial stability. Speaking at the Reagan National Defense Forum in Simi…",
+   "source": "Hellenic Shipping News",
+   "title": "U.S. blockade could wipe out Iran’s oil revenue by year-end, CIA chief says",
+   "topics": [
+    "hormuz",
+    "shipping"
+   ]
+  },
+  {
+   "feed": "hellenic",
+   "id": "1c4ed9a5daf85c7c2413db63d0d6f17487027bef",
+   "link": "https://www.hellenicshippingnews.com/eus-russian-lng-bill-hits-e10bn-as-import-ban-looms/",
+   "published": "2026-12-07T11:00:23Z",
+   "snippet": "With the ban on Russian LNG under existing long term contracts due to take effect on 1 January 2027, EU ports are expected to receive 18 Yamal cargoes in November alone — up from 10 in October. The European Union is estimated to have…",
+   "source": "Hellenic Shipping News",
+   "title": "EU’s Russian LNG bill hits €10bn as import ban looms",
+   "topics": [
+    "shipping"
+   ]
+  },
+  {
+   "feed": "oilprice",
+   "id": "a5d6e3b1493439cf43179ce117887524e6161e76",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
+   "published": "2026-12-07T11:00:00Z",
+   "snippet": "The UK power grid operator has issued a new warning of tight power margins for Monday, in yet another instance since colder temperatures settled in Europe this autumn. The UK’s National Energy System Operator (NESO) updated early on…",
+   "source": "OilPrice.com",
+   "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
+   "topics": [
+    "supply",
+    "refining"
+   ]
+  },
+  {
+   "feed": "google:oil supply",
+   "id": "cd09683418b4994dbd310400a2003fa0a44957f0",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2xOSGF3VDc4YWRHd0NTWmxYS2d0dElmZ1lUdTctRUNWa0ZwNklkcHg5SHdfeVdjYWlFTlE4Z1hMYi02UWpmY3hMbUJ4XzN3eFc1OTYzUlBDdGtVa2RTd3JHLUtabENrQzdFUEtpa0lIS0czbUp2UjNhaldUek42TTlycXJ5eHR2eUhGVDZfdEV4Q1FFT0pHaDJn?oc=5",
+   "published": "2026-12-07T10:59:10Z",
+   "snippet": "",
+   "source": "Asian Oil and Gas News",
+   "title": "Oil Climbs Nearly 2% as Tanker Attacks Fuel Supply Fears",
+   "topics": [
+    "supply",
+    "shipping"
+   ]
+  },
+  {
+   "feed": "google:Strait of Hormuz",
+   "id": "9c2d7e22586df0ab92cb568a6e9dd4ecb7a8f346",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdml4dnVUaXJIbFVGeVk5bXVjc19YYi1rc3JhYmR3NkFQVkZZbHBrX2d0RmZER1I5dUc5SWFIUmh1T0ViS0g2S3ZFUUZvM093amhDNDVrUkNmU1Z6YWpOMEcteDRNTnJNSFo5SXJMczVZQktKZElocnEyRGZyR1E2NnNwVXU5bEZkRzVTMlkycERqTzBuNll6dnVmVnI5c0U0OEV1OGotRQ?oc=5",
+   "published": "2026-12-07T10:58:05Z",
+   "snippet": "",
+   "source": "La Voce di New York",
+   "title": "Strait of Hormuz: U.S. F-16 Downed By Another American Jet",
+   "topics": [
+    "hormuz"
+   ]
+  },
+  {
+   "feed": "google:OPEC output",
+   "id": "8213d187d9b21c026df6b2c2eb2112b5f8bb5408",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVG83Ykt2a3Q2bmlvVDB0bTdmNXo3eklxUTJpYXprTDhPa2w2cmt5Sl9KN3lHdjZOVDBoaU1GUVFjQkkzdUZLMnloM3NJZk9yWmp1czFHb1VWM3FWM24ycGpZQmpNVlRnbjFpeDNCWFhaR2ZxTUhOS1RmT1J5R0VJTXQyaFp6TnJ2TUtKNGUyanRLaEE5VmZ1VG5Qc0g3bXNuQ3BiWkxabTVJVmhVS0p6UXJkVnJNdHNGRnc?oc=5",
+   "published": "2026-12-07T10:55:09Z",
+   "snippet": "",
+   "source": "Reuters",
+   "title": "Russia says OPEC+ to continue with current oil output quotas into 2027",
+   "topics": [
+    "supply"
    ]
   }
  ],
