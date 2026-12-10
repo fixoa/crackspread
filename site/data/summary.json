@@ -1,83 +1,83 @@
 {
- "as_of": "2026-12-09T16:30:00Z",
+ "as_of": "2026-12-10T06:43:48Z",
  "crack_o_meter": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-08",
   "label": "Gaping",
   "level": 3,
-  "percentile": 96.3,
-  "stale": true,
+  "percentile": 91.1,
+  "stale": false,
   "unit": "USD/bbl",
-  "value": 62.328
+  "value": 41.734
  },
  "deltas": {
   "brent": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 98.28,
+   "as_of": "2026-12-08",
+   "delta": 3.08,
+   "now": 101.36,
    "prev": 98.28,
    "prev_as_of": "2026-12-01",
    "unit": "USD/bbl"
   },
   "brent_wti_spread": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 11.56,
+   "as_of": "2026-12-08",
+   "delta": 5.59,
+   "now": 17.15,
    "prev": 11.56,
    "prev_as_of": "2026-12-01",
    "unit": "USD/bbl"
   },
   "crack_321": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 32.532,
+   "as_of": "2026-12-08",
+   "delta": -4.952,
+   "now": 27.58,
    "prev": 32.532,
    "prev_as_of": "2026-12-01",
    "unit": "USD/bbl"
   },
   "diesel_crack": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 62.328,
+   "as_of": "2026-12-08",
+   "delta": -20.594,
+   "now": 41.734,
    "prev": 62.328,
    "prev_as_of": "2026-12-01",
    "unit": "USD/bbl"
   },
   "gasoline_crack": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 0.294,
+   "as_of": "2026-12-08",
+   "delta": -5.516,
+   "now": -5.222,
    "prev": 0.294,
    "prev_as_of": "2026-12-01",
    "unit": "USD/bbl"
   },
   "gasoline_nyh": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 2.347,
+   "as_of": "2026-12-08",
+   "delta": -0.058,
+   "now": 2.289,
    "prev": 2.347,
    "prev_as_of": "2026-12-01",
    "unit": "USD/gal"
   },
   "heating_oil_nyh": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 3.654,
+   "as_of": "2026-12-08",
+   "delta": -0.345,
+   "now": 3.309,
    "prev": 3.654,
    "prev_as_of": "2026-12-01",
    "unit": "USD/gal"
   },
   "jet_crack": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 41.916,
+   "as_of": "2026-12-08",
+   "delta": -19.04,
+   "now": 22.876,
    "prev": 41.916,
    "prev_as_of": "2026-12-01",
    "unit": "USD/bbl"
   },
   "jet_gulf": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 3.338,
+   "as_of": "2026-12-08",
+   "delta": -0.38,
+   "now": 2.958,
    "prev": 3.338,
    "prev_as_of": "2026-12-01",
    "unit": "USD/gal"
@@ -126,27 +126,27 @@
    "unit": "million barrels per day"
   },
   "ulsd_nyh": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 3.824,
+   "as_of": "2026-12-08",
+   "delta": -0.417,
+   "now": 3.407,
    "prev": 3.824,
    "prev_as_of": "2026-12-01",
    "unit": "USD/gal"
   },
   "wti": {
-   "as_of": "2026-12-01",
-   "delta": 0.0,
-   "now": 86.72,
+   "as_of": "2026-12-08",
+   "delta": -2.51,
+   "now": 84.21,
    "prev": 86.72,
    "prev_as_of": "2026-12-01",
    "unit": "USD/bbl"
   }
  },
  "fallback": true,
- "fetched_at": "2026-12-09T16:34:20Z",
- "generated_at": "2026-12-09T16:34:20Z",
- "headline": "Diesel crack: no fresh FRED data, last value $62.33/bbl (as of 2026-12-01)",
- "inputs_digest": "3bb38fd64535e00ee04960fcd50d07c578fcc150",
+ "fetched_at": "2026-12-10T06:50:48Z",
+ "generated_at": "2026-12-10T06:50:48Z",
+ "headline": "Diesel crack -20.59 $/bbl since last update, now $41.73/bbl (as of 2026-12-08)",
+ "inputs_digest": "545cd42efaf7067d5908bacdb5ffa63c9e96eb4f",
  "model": "",
  "provider": "none",
  "quips": [],
@@ -157,33 +157,33 @@
  "what_changed": [
   {
    "sources": [
-    "https://oilprice.com/Latest-Energy-News/World-News/Quality-Problems-Cut-US-Demand-for-Venezuelan-Oil.html"
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQTVYzcWFabnlGQnFPbFdlZmZzMEFxVU02VHJ6MXJHN3E3VUJYMmRzdkVYX2tLajJfMDNPY2RGZDlNRG45YkZaUXFjZ29tUjY4U1BDT18wOWJaU1EtUUdrTFU1cUtpYko0UjlOQlpmNE5yZkE?oc=5"
    ],
-   "text": "Quality Problems Cut U.S. Demand for Venezuelan Oil"
+   "text": "Swiss charter airline Air Mountain loses appeal as Federal Supreme Court upholds bankruptcy"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1pCOHg5bDFiVFBySHpEd3FwamxqbDRPNVdhblhjT0NDbnVyQ3c1M1F1YnlCSTN0Wl9FZ2VvLTBWNGJ0Z0NSd2tJaWMwNmVwMVBEU192TlBhcDlKNDdMY1VhZlFoc3NHcHhDNXkxTmZMRm01Q3o4dmFFOXlLcmd5b1NrdkxZeU5pWkJUbTdwQjBFX2IzaDJOdFhXU2U5eENHMk01SFdvWlRVdGRm?oc=5"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQzVtSlE1eUhJUzBma25CZm5obEt1N1V6YTFuamdJVXRlRHl4WGpwT2Y0M2FEUnlPbmdmUGUtUkJMNmxuQ0FwcjVlUm5kOTltNy1naFM3dVI0ZTMwYmVSVXFfbFpVd1lVaWdGd2hlN2JVQ2dEZ0phelJxalZUX1RpdlhFb2kzUk56azJKV1U0b0U0TjBpYWZ4Y3NkT3dhbFE?oc=5"
    ],
-   "text": "Airline profits to keep falling on record fuel costs, IATA says"
+   "text": "What does a 2026 full-year loss mean for Air New Zealand (ASX:AIZ)?"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xMDBrQ3RETWZMc1VVak9nc05SQU03SGlCekhqZkZBUWdtRTRxTlhzQlF2eEEyUHZYcjNkaUUzU2lFU0RwaFRZY3NRNVU3XzA?oc=5"
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmowU05MZEhscXcyY1c3WVpCQm9jTzNpTGk0d2l1Y2xKamN6VUFZRDlwSFBpOGJwTzhsX3ZBRFpJYTVaanZPcGlrMVVIZnAtWTFBMHliVEt1VVNtM285X1ZqRi1wMzBEbG9Zb2JvUjRTSGxpOE9icFZ4N2hCREhfajN0Mlp5VWgyamhENTVtY1BOQlRPRVFHNlpYU2xSVTJFUkFEcjJSb3FzZmVlQnFNZk5ST0s5a1dFN0hN?oc=5"
    ],
-   "text": "Explosion injures two violating oil tankers while transporting crude oil east of Strait of Hormuz"
+   "text": "Oil price forecast: could Brent fall into the $70s despite the Iran conflict?"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1VUc1QzM2NzcE1EcGtiVVNBTWFQTWIzZVZGMG9hTzhEV29JQlpNNS04bzNFTTNrNUpVXzZ5Q2k1WEhXVUhpWkREMFprOWZ0ODZZNXJOaVUtamxIYko2enB5bXZrTlhMWTVNMHdiRVdWdVRzRXFtX0xMZXdNMzhZOWVmOUY2WURxQ1JCMnlfajZsT0ptMWs1WVlBWmFzSndFR1JvLS15YUhDTGgxa2NrRzJzR1JZT3hs?oc=5"
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVhLcjFhdk5WOG5sYUdhZ2EtcDdfeGpvYXlMSG5vTm8wWTZ3TlpmVTBjSmxaazJ5a1hfQ3NhOFN5U25UbmQ5YkdCNC1wS1N2ZXR3WC0yRV91RTY3c0g1VTgwOEs2cS1YRGxYaVlzVnpYNFlRR2RfaFBWYzFYbHlUZ3NLLXg0dk91LTlfQnhOYkhvVlV1ZVVDMy1lbw?oc=5"
    ],
-   "text": "Iran says 2 oil tankers catch fire after explosions east of Strait of Hormuz"
+   "text": "Pakistan refinery margins fall 28% to $11.8 per barrel"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5Tzk0M3hjdUF4OWl2SVhJcGgyMkxhN2hFWjU0U3NwWTROTl8zcDFMSGZFaVBHTTZMSUVEVGM5a2JFM0FPOEZmQ2Z1YVVMS2dHQURyN0xHbHY0T2s4OURtSXZrbGpnRXUwN1Rr?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDk3Wm1LbWRDYjVRbFR6M25xaHlMQ2ZtQ2lTOTVieEFoLURmcURaSUtiZFFtZFhwNnRNR1ZfV1lUTlJnTndiUG5UUXB5SXIxRVR5bFNnNV9UMW93QUx1aUtCQVZPWGdZZjEwYjVBNldaYTdzTndCNGZpSTlJak1OU2p0Y1g5WXhYRWExUU84M2JnR3FvbWJnYk1VS2I?oc=5"
    ],
-   "text": "US Destroys 2 Iranian Mine Drones In 5 Days Before Any Mine Hits The Water"
+   "text": "Airlines face record $438bn fuel bill as 2027 profit forecast falls"
   }
  ]
 }
