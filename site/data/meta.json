@@ -1,11 +1,11 @@
 {
  "dry_run": false,
- "duration_s": 85.552,
+ "duration_s": 83.328,
  "fixtures": false,
- "generated_at": "2026-12-11T03:23:28Z",
- "last_run": "2026-12-11T03:23:28Z",
+ "generated_at": "2026-12-12T03:20:54Z",
+ "last_run": "2026-12-12T03:20:54Z",
  "python": "3.12.16",
- "run_id": "20261211-032328-bcc28c",
+ "run_id": "20261212-032054-f377e5",
  "schedule": {
   "hours": [
    3,
@@ -22,7 +22,7 @@
    "eia_error": "skipped: EIA_API_KEY not set",
    "error": null,
    "jodi_month": "2026-09",
-   "last_success": "2026-12-11T03:23:28Z",
+   "last_success": "2026-12-12T03:20:54Z",
    "ok": true,
    "partial": [
     "consumers"
@@ -35,8 +35,8 @@
    "changed": true,
    "claims": 10,
    "error": null,
-   "last_success": "2026-12-11T03:23:28Z",
-   "mentions": 6,
+   "last_success": "2026-12-12T03:20:54Z",
+   "mentions": 11,
    "ok": true,
    "stale": false,
    "with_portwatch": 3
@@ -44,7 +44,7 @@
   "eia_steo": {
    "changed": false,
    "error": null,
-   "last_success": "2026-12-11T03:23:28Z",
+   "last_success": "2026-12-12T03:20:54Z",
    "months": 48,
    "ok": true,
    "quote_found": true,
@@ -53,22 +53,22 @@
    "via": "xlsx"
   },
   "fred": {
-   "changed": false,
+   "changed": true,
    "error": null,
-   "last_success": "2026-12-11T03:23:28Z",
+   "last_success": "2026-12-12T03:20:54Z",
    "ok": true,
    "partial": [],
-   "stale": false,
+   "stale": true,
    "via": "fred"
   },
   "news": {
-   "candidates": 480,
+   "candidates": 504,
    "changed": true,
    "dropped": {
-    "capped": 378,
-    "duplicates": 42,
-    "filtered": 77,
-    "too_old": 12,
+    "capped": 404,
+    "duplicates": 40,
+    "filtered": 81,
+    "too_old": 13,
     "unusable": 14
    },
    "error": null,
@@ -77,7 +77,7 @@
    ],
    "feeds_ok": 19,
    "items": 60,
-   "last_success": "2026-12-11T03:23:28Z",
+   "last_success": "2026-12-12T03:20:54Z",
    "ok": true,
    "stale": false
   },
@@ -85,7 +85,7 @@
    "changed": false,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-11T03:23:28Z",
+   "last_success": "2026-12-12T03:20:54Z",
    "model": "",
    "ok": true,
    "provider": "none",
@@ -95,7 +95,7 @@
   "shipping": {
    "changed": false,
    "error": null,
-   "last_success": "2026-12-11T03:23:28Z",
+   "last_success": "2026-12-12T03:20:54Z",
    "latest": "2026-12-06",
    "ok": true,
    "rows": 3525,
@@ -107,7 +107,7 @@
    "changed": true,
    "error": null,
    "fallback": true,
-   "last_success": "2026-12-11T03:23:28Z",
+   "last_success": "2026-12-12T03:20:54Z",
    "model": "",
    "ok": true,
    "provider": "none",

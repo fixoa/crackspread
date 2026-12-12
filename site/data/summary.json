@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-11T03:19:31Z",
+ "as_of": "2026-12-12T03:08:30Z",
  "crack_o_meter": {
   "as_of": "2026-12-08",
   "label": "Gaping",
   "level": 3,
   "percentile": 91.1,
-  "stale": false,
+  "stale": true,
   "unit": "USD/bbl",
   "value": 41.734
  },
@@ -143,10 +143,10 @@
   }
  },
  "fallback": true,
- "fetched_at": "2026-12-11T03:23:28Z",
- "generated_at": "2026-12-11T03:23:28Z",
- "headline": "Diesel crack unchanged since last update, $41.73/bbl (as of 2026-12-08)",
- "inputs_digest": "3bef385901e116da417cde2ab10204c465c95916",
+ "fetched_at": "2026-12-12T03:20:54Z",
+ "generated_at": "2026-12-12T03:20:54Z",
+ "headline": "Diesel crack: no fresh FRED data, last value $41.73/bbl (as of 2026-12-08)",
+ "inputs_digest": "75addda207871982874f64f349e27c6d408e3220",
  "model": "",
  "provider": "none",
  "quips": [],
@@ -157,33 +157,33 @@
  "what_changed": [
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Sb0lFUHNKa0xYUW81S0VINGszV2JOTzFHbjNnY3dfMFFOVkd0X3ZCZFdFM1Vwb21SMGtqOFlkaF9HcHpKS0NrLQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2plMUNjTHZMUW80Tzd2aTJvQTcxa3BwejluMDVfYkQtQ25UUTJkSkRfSnNreWJUbjdwRV9nZUJ3NGFCTl9KNUZCbWRBU3J4aFJLY0RKci0xWHRRbnNQQzFFZnRMS3hPVGZBMkZWdE53c2FBMW9sZ0VOUWFUUWJOR2ZfT2txNGcxZ1N0TEtfNnctNHY1TkVXb01xdWl3TDVOaEdZ?oc=5"
    ],
-   "text": "Iran bans ships that dock at ‘Israeli’ ports from Strait of Hormuz"
+   "text": "Venezuela Bets on 1.4 Million Barrels a Day to Fund a $27.68 Billion Budget for 2027"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LMk1UeHE0empkVXYzS3Rvd1F6Qll1MjgyN0ZieTFRRDkzM28wM3RjaWVYSXVBU19LMFVkLWFYYmRXZTV4WTBQakdkMG16MzhGdWREV1hqTzY4TXF4cnhTSzQwUldvN1RBaC1qVFZwcW9mdzA?oc=5"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjQzWlBicjdZNUZ6a2Z6bmxaTUktVlhMemhTc3JOLUpoaUdiUmlPNW01Z1BSb243VUgtWmdTRVRzakpMdTRzeXlNeFRVRE9mbWpJTnFhNVZBZ1RYbVFLTWt6YU1pa01mMk1ycHp0R2NVY3poR1kxZ2x6X1EwY0lXLTZSSDRIbDVwUmdiZ3BjVlFEYzJwbEh2QkFOLVRLdFB3b2Z3ZUZKNTdQWkZPdEtN?oc=5"
    ],
-   "text": "Europe's Jet Fuel Market Flips Into Contango as Supplies Prove Ample"
+   "text": "Strait of Hormuz nearly at a standstill: Maritime traffic drops by 80 percent"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOejhDLWd4STNoeXFDVDFqbjBDUnQ1V2dwbGh4eTVBcVVHZm9HclBYak1NUmZocHhxbGVsUm5VLTlITktua2RqMFFSczRXc3l0RnNsTFFRMXdOblhvcGFQb05OVE9NMEVPMkRKbXk4bnRKWFNmYUtodGw3MGdWSG5RODk0VEJwQl90R0NjeEN6d1kyVVZpSE1DMU5xQjNCZjJYaHNzOVpWTWVXV2oyM3c?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XOUxKUGt0WWgxeEpYZ1lQdlVvR3VlVzcwalhuNWJ0RGVHOTdqZ0hya182RFdDMDZ3VU5Za1RiRUYtdmJFMnhlWGgxRkI5ZDdoTDh5N2FVcFBsN2pkMUlPVGxoRlRCdHoxNGRVU0VRaGg?oc=5"
    ],
-   "text": "PH targets first Strategic Petroleum Reserve tank by Dec. 2027 to cushion fuel shocks"
+   "text": "Petrol Price in India | Check Latest Petrol Rates in India Today"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRkFrTWs5Tl93OHFvM1lmaEpUd1NLS01FSjRmWF9xSHlkYUdTalRzVW8wNUs2ZlRiUmFFUEV3eDhaQ3EydzZpaThJRDZNTFdmX3kyVC0xMXZFMm9tOHNDVlpubTVlaHRxQ1I0bVE4V0RhMUlTLUdtZVRLc1VRYjBmZ1gteTJLaE1zY1VlMFJMZnVESm40d09wODJ3N0xlaXJlU0tSSWZrWFNoRlV2X2UtOXY0aEw0MHhaVDlJNnotMGZFLWozdk0yZC1hbk1LekZJT1FNTUY4WHdZNm43eVRaM0hjc1lhTnJ6NWJHQ3ZkUDc1QjJZN2I0RFVFX1Q5Z9IBgwJBVV95cUxONjNUdERiY25TNTdYYkhDY0FReVdaV2FjWlJ0dG9udHREaTg4ZUJrMm93QW1taXB5Qlp0ZHh1SUpqRjB4ajlIbTdhTHFlM2tIN0xOblVGd1hfcE5NSERfLV9VckxGQmRMbFAzc1o1djFpTktXRmhXU2pNU3V0VDZ1LXVPbXo0VzVJc0pqN1g2QnczRkk5RVhUUXE1Ty1LZU5BbEJyVERyLWJLNWgwNkVCTnp5TW84eE5NeGJOUDdHbFBuaVlJNDFGTTBaMTRoRWFRQThpenhhdHJWMGR3NUFlZjlRTDNoZW5vSWxEcHNsaXdwRk16U1NQS3FjZVdoOHJJbFE0?oc=5"
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaTN1NU12bmNCdVVMQ3NCY0xPZGhINUduWjYxM0lQMDhvMmN3WHNuQS14WU05U3BNME40V3ZwM0NsdVYtQ0JTYWxxSl9KTE9ET3NlRnBVU1JUNlpQWnJWOHJNYUtQb2lCRDgzdnRqWVpHZDU3aVhyLTFlcEtoMlVCWDJBaHRGQzdaZGduc3d1S2F1d08tNFF0TmdieF9mSl9RSEhjV0RYVmV3UXdYZ1B1cmNnWHNGVy02R1JvSG1PMjBhbi1WVGfSAcYBQVVfeXFMTWkzdTVNdm5jQnVVTENzQmNMT2RoSDVHblo2MTNJUDA4bzJjd1hzbkEteFlNOVNwTTBONFd2cDNDbHVWLUNCU2FscUpfSkxPRE9zZUZwVVNSVDZaUFpyVjhyTWFLUG9pQkQ4M3Z0allaR2Q1N2lYci0xZXBLaDJVQlgyQWh0RkM3WmRnbnN3dUthdXdPLTRRdE5nYnhfZkpfUUhIY1dEWFZld1F3WGdQdXJjZ1hzRlctNkdSb0htTzIwYW4tVlRn?oc=5"
    ],
-   "text": "‘WHO CONTROLS HORMUZ?’: Elissa Slotkin Uses Trump’s Own Words To Grill Hegseth’s NORTHCOM Pick"
+   "text": "IEA cuts 2027 oil supply forecast as Middle East, Russia disruptions cloud market outlook"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOHM3RW0zckZYQTl0bFVIY2tONGNYSU45Sk1aUkl3RHNmN1hmYWVUQlYxQnF1blktUXdSWTZYYjA5TEYxc1Q0OV84eUgweVMzYmw3eGlEY1o4QjhkNW5jNmpaUGQ0dWp6V1dkLV9NXzdXM0NvVzJJbEhqR1J2clM4SXlnNGRTeFI1VkFtNnBtU3FNdE9OMFFTRElMd2NBQS1lenFxZHFWNmNBMnBVRVNRSGF0ZUFWZzlNR0QzOU1NZHpXTjhiWVlGOU5mZ3dfT2hucm1JcDRLSDlRNlXSAeABQVVfeXFMUDlDQ2pjLWJnNzlXM2M0TTlIQVlQUlRhQXRUajZkQXlrVURVZjRULUMtNzNRY1o3THBxdW40NmNITnpEeFhPVjNiMzNSLWdPSlN4QkdrUUhjN3ZfMXJFckpCa2NfWHEzTUVGRTEzUFhJTzQtWXliR3ZaZEVndzE0Qk9XVk9TMDVYYzVpb0xFZjc4c1Y4YnAxOUJzYXVkSjVJMFZWakdOUjFaZkVNV2wzdlhyNVVFX05HOFEwbTkwMTRZeEtKZXJrQlBkRHRSSVEzemJXNzdUWTdDSkdYdVA0Zng?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY2tqUDdiaEV2X2lQb2R3Q3F6SldIUkhfWjhySVFQeUxNc0tBc2c5VmlDbzgyQUZ4Y0lGSWcwYkhJdEFJSktlZThtU1RWYUpvTGJnZFlUWUpqVjBMSEVxYl9nd0x4Mk81TlprRjdyQXZzbFhnNE1VWTlrMzZjd3I2bVAya0VnYklNQUp1aWVjZ2tObk05bjVGR2l5OHJBWjlxR0VMUkR0Z1ZjdVU?oc=5"
    ],
-   "text": "Oil prices fall after US House vote to curb Iran war, Netanyahu ouster"
+   "text": "Unidentified projectile strikes tanker in Strait of Hormuz — Anadolu Agency"
   }
  ]
 }
