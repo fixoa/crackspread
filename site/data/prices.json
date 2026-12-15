@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-08",
- "fetched_at": "2026-12-12T03:20:54Z",
- "generated_at": "2026-12-12T03:20:54Z",
+ "as_of": "2026-12-14",
+ "fetched_at": "2026-12-15T22:59:37Z",
+ "generated_at": "2026-12-15T22:59:37Z",
  "history": {
   "brent": [
    66.04,
@@ -8948,7 +8948,7 @@
  "latest": {
   "brent": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "series_id": "DCOILBRENTEU",
    "source": "FRED DCOILBRENTEU",
    "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
@@ -8958,7 +8958,7 @@
   },
   "brent_wti_spread": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "formula": "DCOILBRENTEU - DCOILWTICO",
    "inputs": {
     "DCOILBRENTEU": 101.36,
@@ -8972,7 +8972,7 @@
   },
   "crack_321": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "formula": "(2*DGASNYH*42 + 1*DDFUELNYH*42)/3 - DCOILWTICO",
    "inputs": {
     "DCOILWTICO": 84.21,
@@ -8987,7 +8987,7 @@
   },
   "diesel_crack": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "formula": "DDFUELNYH*42 - DCOILBRENTEU",
    "inputs": {
     "DCOILBRENTEU": 101.36,
@@ -9001,7 +9001,7 @@
   },
   "gasoline_crack": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "formula": "DGASNYH*42 - DCOILBRENTEU",
    "inputs": {
     "DCOILBRENTEU": 101.36,
@@ -9015,7 +9015,7 @@
   },
   "gasoline_nyh": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "series_id": "DGASNYH",
    "source": "FRED DGASNYH",
    "source_url": "https://fred.stlouisfed.org/series/DGASNYH",
@@ -9025,7 +9025,7 @@
   },
   "heating_oil_nyh": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "series_id": "DHOILNYH",
    "source": "FRED DHOILNYH",
    "source_url": "https://fred.stlouisfed.org/series/DHOILNYH",
@@ -9035,7 +9035,7 @@
   },
   "jet_crack": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "formula": "DJFUELUSGULF*42 - DCOILBRENTEU",
    "inputs": {
     "DCOILBRENTEU": 101.36,
@@ -9049,7 +9049,7 @@
   },
   "jet_gulf": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "series_id": "DJFUELUSGULF",
    "source": "FRED DJFUELUSGULF",
    "source_url": "https://fred.stlouisfed.org/series/DJFUELUSGULF",
@@ -9058,8 +9058,8 @@
    "value": 2.958
   },
   "retail_diesel_us": {
-   "as_of": "2026-12-07",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "as_of": "2026-12-14",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "note": "Weekly average, dated by the Monday of the survey week.",
    "series_id": "GASDESW",
    "source": "FRED GASDESW",
@@ -9067,11 +9067,11 @@
    "stale": false,
    "stale_kind": "weekly",
    "unit": "USD/gal",
-   "value": 5.286
+   "value": 5.015
   },
   "retail_gasoline_us": {
-   "as_of": "2026-12-07",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "as_of": "2026-12-14",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "note": "Weekly average, dated by the Monday of the survey week.",
    "series_id": "GASREGW",
    "source": "FRED GASREGW",
@@ -9079,11 +9079,11 @@
    "stale": false,
    "stale_kind": "weekly",
    "unit": "USD/gal",
-   "value": 3.464
+   "value": 3.393
   },
   "ulsd_nyh": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "series_id": "DDFUELNYH",
    "source": "FRED DDFUELNYH",
    "source_url": "https://fred.stlouisfed.org/series/DDFUELNYH",
@@ -9093,7 +9093,7 @@
   },
   "wti": {
    "as_of": "2026-12-08",
-   "fetched_at": "2026-12-12T03:20:54Z",
+   "fetched_at": "2026-12-15T22:59:37Z",
    "series_id": "DCOILWTICO",
    "source": "FRED DCOILWTICO",
    "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
@@ -9105,7 +9105,7 @@
  "schema_version": 1,
  "source": "FRED, Federal Reserve Bank of St. Louis; data: U.S. EIA",
  "source_url": "https://fred.stlouisfed.org/",
- "stale": true,
+ "stale": false,
  "stats": {
   "brent_wti_spread": {
    "as_of": "2026-12-08",
