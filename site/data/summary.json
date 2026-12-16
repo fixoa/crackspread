@@ -1,83 +1,83 @@
 {
- "as_of": "2026-12-16T13:49:43Z",
+ "as_of": "2026-12-16T23:14:50Z",
  "crack_o_meter": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-15",
   "label": "Gaping",
   "level": 3,
-  "percentile": 91.1,
-  "stale": true,
+  "percentile": 93.2,
+  "stale": false,
   "unit": "USD/bbl",
-  "value": 41.734
+  "value": 49.516
  },
  "deltas": {
   "brent": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 101.36,
+   "as_of": "2026-12-15",
+   "delta": -18.03,
+   "now": 83.33,
    "prev": 101.36,
    "prev_as_of": "2026-12-08",
    "unit": "USD/bbl"
   },
   "brent_wti_spread": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 17.15,
+   "as_of": "2026-12-15",
+   "delta": -11.55,
+   "now": 5.6,
    "prev": 17.15,
    "prev_as_of": "2026-12-08",
    "unit": "USD/bbl"
   },
   "crack_321": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 27.58,
+   "as_of": "2026-12-15",
+   "delta": -1.668,
+   "now": 25.912,
    "prev": 27.58,
    "prev_as_of": "2026-12-08",
    "unit": "USD/bbl"
   },
   "diesel_crack": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 41.734,
+   "as_of": "2026-12-15",
+   "delta": 7.782,
+   "now": 49.516,
    "prev": 41.734,
    "prev_as_of": "2026-12-08",
    "unit": "USD/bbl"
   },
   "gasoline_crack": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": -5.222,
+   "as_of": "2026-12-15",
+   "delta": 10.932,
+   "now": 5.71,
    "prev": -5.222,
    "prev_as_of": "2026-12-08",
    "unit": "USD/bbl"
   },
   "gasoline_nyh": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 2.289,
+   "as_of": "2026-12-15",
+   "delta": -0.169,
+   "now": 2.12,
    "prev": 2.289,
    "prev_as_of": "2026-12-08",
    "unit": "USD/gal"
   },
   "heating_oil_nyh": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 3.309,
+   "as_of": "2026-12-15",
+   "delta": -0.258,
+   "now": 3.051,
    "prev": 3.309,
    "prev_as_of": "2026-12-08",
    "unit": "USD/gal"
   },
   "jet_crack": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 22.876,
+   "as_of": "2026-12-15",
+   "delta": 7.698,
+   "now": 30.574,
    "prev": 22.876,
    "prev_as_of": "2026-12-08",
    "unit": "USD/bbl"
   },
   "jet_gulf": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 2.958,
+   "as_of": "2026-12-15",
+   "delta": -0.246,
+   "now": 2.712,
    "prev": 2.958,
    "prev_as_of": "2026-12-08",
    "unit": "USD/gal"
@@ -126,27 +126,27 @@
    "unit": "million barrels per day"
   },
   "ulsd_nyh": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 3.407,
+   "as_of": "2026-12-15",
+   "delta": -0.244,
+   "now": 3.163,
    "prev": 3.407,
    "prev_as_of": "2026-12-08",
    "unit": "USD/gal"
   },
   "wti": {
-   "as_of": "2026-12-08",
-   "delta": 0.0,
-   "now": 84.21,
+   "as_of": "2026-12-15",
+   "delta": -6.48,
+   "now": 77.73,
    "prev": 84.21,
    "prev_as_of": "2026-12-08",
    "unit": "USD/bbl"
   }
  },
  "fallback": true,
- "fetched_at": "2026-12-16T14:17:55Z",
- "generated_at": "2026-12-16T14:17:55Z",
- "headline": "Diesel crack: no fresh FRED data, last value $41.73/bbl (as of 2026-12-08)",
- "inputs_digest": "ed3d8581e67d492214ae875f254822edbc5f433d",
+ "fetched_at": "2026-12-16T23:25:58Z",
+ "generated_at": "2026-12-16T23:25:58Z",
+ "headline": "Diesel crack +7.78 $/bbl since last update, now $49.52/bbl (as of 2026-12-15)",
+ "inputs_digest": "32d2a0e5836714820c09e8aa75fa31d650936013",
  "model": "",
  "provider": "none",
  "quips": [],
@@ -157,33 +157,33 @@
  "what_changed": [
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSW5PX1JOZ0tkcG9kZl9FMlNKOHRGaGZONUZsQi11ZU9ZazJWaEl0SU9ZeU1NUms5OWU1UEFtUnNmUnlwRHVjeXFsajdOVXdLZ0hfMVBiV05JODBpNklPeHUybDBUNmJ3U05kazdxMXhjY2dZSDlER3Z0RUFVcDl3ejA4LThYaDIySzlYUGZMcU4zRFYtSXNrb1VMdV95NEZNZURTWWFmaF96Zk5HakE?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSW5IQ3RCYmxlYl83U1VZZ3RFVzRhTEtRXzN2MFJpYXVVcWdXZzduazA0WS1xM09teGZILUcyZENKQkJEY3NsRURzdXlHb3dURWM3YUhBc2FvcTNzdVhBNy00YjFHMGZNQ3dabDlyYkU1aGZheHpNTEtRU3FfclRBajJTYlhlUWNSMGVYVEpTdjFMek5XLVhITzYyeFdZTG85VzRZS1lmaktsbWxVWEE?oc=5"
    ],
-   "text": "Mideast VLCC rates sink to 3-month lows on increased tanker supply"
+   "text": "Tanker sinks off Djibouti in ‘likely’ Houthi attack"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR050bHJ5Y1RnRWJsWVI0d0x0M1ZILXctdzdDSW91N1R4eUJQMEk2aXdKQ0xNSS1CcDV1S2QtUnNvU3pBZDFqaGw3MDJadTRkZHlOU0cySlhQbHB6ZlZrc3RwRzFYVTFYZjJSanFLdGNFUlRnRVZpYU5RQ21OM0E5b2JmZFBITl9pdUJSMmhiQkdRd04tSElKNTFHM1IzREx4T3RxT2Vmak1NRmRsSlE?oc=5"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTWFRVN01DQXpqcm1fRlplUUxRQVV3RmdBcVNsc3RQeThxeUFQV2FfN3I5eDk2aTVZUW9aT21lX0o4RG1VejdCMEc3WWVBMXlHX3k2LUptbFNnUQ?oc=5"
    ],
-   "text": "Oil futures: Crude off lows as tanker strikes fuel escalation fears"
+   "text": "Oil Holds Gains as Middle East Supply Risks Stay in Focus"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSjd2bDRvemtfQnZQZ1pVeXp4V01FRldSeU05RXRCRWFzNGRCdmNLZDVjdEpqc2RWdk5ZWU9rbk1oX3pqWUV6anNBNXY4WmlSOWJUZktnbzNCYzRQb3BzbTMzcDFjZzhPckZMemZxWGdSbjAyOXR5T2xhaXBFdFZ1ejVhWDMtV0xuS1V3aF96UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY1Jhd1hjT1JSdF9UN0hLczNxMllBSHhMX3d2RmFtcTUxOHJ0ckpiSmgwUWRnc0M5X0pRN1pHZFJMcG40dHB1S3BJcVZKNFNpbXpOeHRLenZyZEdIamN6RmZrRVhzRHptY1RybkcwQUhPQmFNWUxDdEZ2Ui1BNnVVbHF0RlBXQmFTNXVjTkNxbEc?oc=5"
    ],
-   "text": "Iraq, Saudi Arabia lead OPEC+’s output growth in November"
+   "text": "Middle East tensions steady oil prices amid supply concerns"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ21PNll0S0NNTW9rMC1rbFhaaGtYTkZteDNvOExsWEMzVXpEME1aSEFqdnNxdDRJd2J3c05kWGM2MTJYcFVhdW1yOC1ZYlJ0SEVteUVMOEZCZklMcUxXQjZZVnB4eFVKbmhUQzFVMkFSNUo4RUh2cldkMnpuNEh6YjVPeE1rTFJzUkNYVkNzVDl4T2puXzVZbmhrMGdBSVZlNkN1ZlAyWVphdWhRVjZjZFJPc21DX2k0TVE?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw?oc=5"
    ],
-   "text": "Three more vessels hit in Hormuz and Iraqi waters, leaving three seafarers missing"
+   "text": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism"
   },
   {
    "sources": [
-    "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html"
+    "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html"
    ],
-   "text": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low"
+   "text": "Oil Glut Forecasts Face a Major Wild Card in 2027"
   }
  ]
 }
