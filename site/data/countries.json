@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "consumers": {
   "as_of": "2026-10-09",
   "carry_reason": "skipped: EIA_API_KEY not set",
@@ -66,74 +66,74 @@
   "world_total": 103110.2,
   "year": 2024
  },
- "fetched_at": "2026-12-20T09:17:51Z",
- "generated_at": "2026-12-20T09:17:51Z",
+ "fetched_at": "2026-12-21T10:28:28Z",
+ "generated_at": "2026-12-21T10:28:28Z",
  "monthly_crude": {
-  "as_of": "2026-12-20",
-  "country_count": 40,
-  "fetched_at": "2026-12-20T09:17:51Z",
-  "latest_month": "2026-09",
+  "as_of": "2026-12-21",
+  "country_count": 41,
+  "fetched_at": "2026-12-21T10:28:28Z",
+  "latest_month": "2026-10",
   "note": "Crude oil only (JODI CRUDEOIL/INDPROD), monthly; countries that did not report this month are omitted, gaps are never counted as zero",
   "rows": [
    {
     "iso2": "US",
     "iso3": "USA",
     "name": "United States",
-    "value": 13952.7
+    "value": 13761.5
    },
    {
     "iso2": "SA",
     "iso3": "SAU",
     "name": "Saudi Arabia",
-    "value": 8372.1
+    "value": 10562.7
    },
    {
     "iso2": "CA",
     "iso3": "CAN",
     "name": "Canada",
-    "value": 4417.6
+    "value": 4411.3
    },
    {
-    "iso2": "NO",
-    "iso3": "NOR",
-    "name": "Norway",
-    "value": 1967.6
+    "iso2": "CN",
+    "iso3": "CHN",
+    "name": "China",
+    "value": 4357.5
    },
    {
     "iso2": "KW",
     "iso3": "KWT",
     "name": "Kuwait",
-    "value": 1774.0
+    "value": 2100.0
+   },
+   {
+    "iso2": "NO",
+    "iso3": "NOR",
+    "name": "Norway",
+    "value": 1855.6
+   },
+   {
+    "iso2": "NG",
+    "iso3": "NGA",
+    "name": "Nigeria",
+    "value": 1513.0
    },
    {
     "iso2": "VE",
     "iso3": "VEN",
     "name": "Venezuela",
-    "value": 1206.0
+    "value": 1224.0
    },
    {
     "iso2": "DZ",
     "iso3": "DZA",
     "name": "Algeria",
-    "value": 1007.0
+    "value": 1009.0
    },
    {
     "iso2": "ID",
     "iso3": "IDN",
     "name": "Indonesia",
-    "value": 544.1
-   },
-   {
-    "iso2": "GB",
-    "iso3": "GBR",
-    "name": "United Kingdom",
-    "value": 491.1
-   },
-   {
-    "iso2": "MY",
-    "iso3": "MYS",
-    "name": "Malaysia",
-    "value": 424.8
+    "value": 540.2
    }
   ],
   "source": "JODI Oil World Database",
@@ -142,72 +142,72 @@
   "unit": "thousand barrels per day"
  },
  "producers": {
-  "as_of": "2026-12-20",
-  "country_count": 40,
-  "fetched_at": "2026-12-20T09:17:51Z",
-  "note": "crude oil only, monthly, JODI (2026-09); EIA International API unavailable: skipped: EIA_API_KEY not set",
-  "period": "2026-09",
+  "as_of": "2026-12-21",
+  "country_count": 41,
+  "fetched_at": "2026-12-21T10:28:28Z",
+  "note": "crude oil only, monthly, JODI (2026-10); EIA International API unavailable: skipped: EIA_API_KEY not set",
+  "period": "2026-10",
   "rest_of_world": null,
   "rows": [
    {
     "iso2": "US",
     "iso3": "USA",
     "name": "United States",
-    "value": 13952.7
+    "value": 13761.5
    },
    {
     "iso2": "SA",
     "iso3": "SAU",
     "name": "Saudi Arabia",
-    "value": 8372.1
+    "value": 10562.7
    },
    {
     "iso2": "CA",
     "iso3": "CAN",
     "name": "Canada",
-    "value": 4417.6
+    "value": 4411.3
    },
    {
-    "iso2": "NO",
-    "iso3": "NOR",
-    "name": "Norway",
-    "value": 1967.6
+    "iso2": "CN",
+    "iso3": "CHN",
+    "name": "China",
+    "value": 4357.5
    },
    {
     "iso2": "KW",
     "iso3": "KWT",
     "name": "Kuwait",
-    "value": 1774.0
+    "value": 2100.0
+   },
+   {
+    "iso2": "NO",
+    "iso3": "NOR",
+    "name": "Norway",
+    "value": 1855.6
+   },
+   {
+    "iso2": "NG",
+    "iso3": "NGA",
+    "name": "Nigeria",
+    "value": 1513.0
    },
    {
     "iso2": "VE",
     "iso3": "VEN",
     "name": "Venezuela",
-    "value": 1206.0
+    "value": 1224.0
    },
    {
     "iso2": "DZ",
     "iso3": "DZA",
     "name": "Algeria",
-    "value": 1007.0
+    "value": 1009.0
    },
    {
     "iso2": "ID",
     "iso3": "IDN",
     "name": "Indonesia",
-    "value": 544.1
-   },
-   {
-    "iso2": "GB",
-    "iso3": "GBR",
-    "name": "United Kingdom",
-    "value": 491.1
-   },
-   {
-    "iso2": "MY",
-    "iso3": "MYS",
-    "name": "Malaysia",
-    "value": 424.8
+    "value": 540.2
    }
   ],
   "source": "JODI Oil World Database",
