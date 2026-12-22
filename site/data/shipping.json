@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-13",
+ "as_of": "2026-12-20",
  "baseline_year": 2025,
  "chokepoints": [
   {
-   "capacity_tanker_7d": 9277.9,
+   "capacity_tanker_7d": 42764.0,
    "id": "hormuz",
-   "latest_date": "2026-12-13",
+   "latest_date": "2026-12-20",
    "name": "Strait of Hormuz",
    "portid": "chokepoint6",
    "series": {
@@ -111,7 +111,8 @@
      0.3,
      0.4,
      0.4,
-     1.7
+     1.7,
+     0.6
     ],
     "weeks": [
      "2025-W01",
@@ -215,20 +216,21 @@
      "2026-W47",
      "2026-W48",
      "2026-W49",
-     "2026-W50"
+     "2026-W50",
+     "2026-W51"
     ]
    },
-   "tankers_7d": 1.7,
+   "tankers_7d": 0.6,
    "tankers_baseline": 48.2,
-   "tankers_change_pct": -96.0,
+   "tankers_change_pct": -99.0,
    "total_7d": 3.7,
    "total_baseline": 85.5,
    "window_days": 7
   },
   {
-   "capacity_tanker_7d": 357083.1,
+   "capacity_tanker_7d": 344864.6,
    "id": "bab_el_mandeb",
-   "latest_date": "2026-12-13",
+   "latest_date": "2026-12-20",
    "name": "Bab el-Mandeb",
    "portid": "chokepoint4",
    "series": {
@@ -334,6 +336,7 @@
      8.3,
      7.7,
      9.9,
+     6.7,
      6.7
     ],
     "weeks": [
@@ -438,20 +441,21 @@
      "2026-W47",
      "2026-W48",
      "2026-W49",
-     "2026-W50"
+     "2026-W50",
+     "2026-W51"
     ]
    },
    "tankers_7d": 6.7,
    "tankers_baseline": 11.5,
    "tankers_change_pct": -42.0,
-   "total_7d": 26.3,
+   "total_7d": 28.6,
    "total_baseline": 33.5,
    "window_days": 7
   },
   {
-   "capacity_tanker_7d": 540319.6,
+   "capacity_tanker_7d": 629772.4,
    "id": "suez",
-   "latest_date": "2026-12-13",
+   "latest_date": "2026-12-20",
    "name": "Suez Canal",
    "portid": "chokepoint1",
    "series": {
@@ -557,7 +561,8 @@
      15.0,
      14.0,
      14.6,
-     12.6
+     12.6,
+     14.3
     ],
     "weeks": [
      "2025-W01",
@@ -661,20 +666,21 @@
      "2026-W47",
      "2026-W48",
      "2026-W49",
-     "2026-W50"
+     "2026-W50",
+     "2026-W51"
     ]
    },
-   "tankers_7d": 12.6,
+   "tankers_7d": 14.3,
    "tankers_baseline": 14.6,
-   "tankers_change_pct": -14.0,
-   "total_7d": 42.6,
+   "tankers_change_pct": -2.0,
+   "total_7d": 43.0,
    "total_baseline": 38.5,
    "window_days": 7
   },
   {
-   "capacity_tanker_7d": 991850.0,
+   "capacity_tanker_7d": 587809.7,
    "id": "cape",
-   "latest_date": "2026-12-13",
+   "latest_date": "2026-12-20",
    "name": "Cape of Good Hope",
    "portid": "chokepoint7",
    "series": {
@@ -780,7 +786,8 @@
      18.1,
      14.9,
      16.6,
-     15.4
+     15.4,
+     13.9
     ],
     "weeks": [
      "2025-W01",
@@ -884,20 +891,21 @@
      "2026-W47",
      "2026-W48",
      "2026-W49",
-     "2026-W50"
+     "2026-W50",
+     "2026-W51"
     ]
    },
-   "tankers_7d": 15.4,
+   "tankers_7d": 13.9,
    "tankers_baseline": 16.9,
-   "tankers_change_pct": -9.0,
+   "tankers_change_pct": -18.0,
    "total_7d": 72.3,
    "total_baseline": 89.5,
    "window_days": 7
   },
   {
-   "capacity_tanker_7d": 3030348.4,
+   "capacity_tanker_7d": 2628511.7,
    "id": "malacca",
-   "latest_date": "2026-12-13",
+   "latest_date": "2026-12-20",
    "name": "Malacca Strait",
    "portid": "chokepoint5",
    "series": {
@@ -1003,7 +1011,8 @@
      75.9,
      71.1,
      72.0,
-     78.9
+     78.9,
+     71.9
     ],
     "weeks": [
      "2025-W01",
@@ -1107,24 +1116,25 @@
      "2026-W47",
      "2026-W48",
      "2026-W49",
-     "2026-W50"
+     "2026-W50",
+     "2026-W51"
     ]
    },
-   "tankers_7d": 78.9,
+   "tankers_7d": 71.9,
    "tankers_baseline": 82.4,
-   "tankers_change_pct": -4.0,
-   "total_7d": 230.3,
+   "tankers_change_pct": -13.0,
+   "total_7d": 213.1,
    "total_baseline": 234.5,
    "window_days": 7
   }
  ],
- "fetched_at": "2026-12-15T22:59:37Z",
- "generated_at": "2026-12-15T22:59:37Z",
+ "fetched_at": "2026-12-22T17:32:12Z",
+ "generated_at": "2026-12-22T17:32:12Z",
  "licence": "CC BY 4.0",
  "schema_version": 1,
  "source": "IMF PortWatch, daily chokepoint transits (AIS)",
  "source_url": "https://portwatch.imf.org/",
- "stale": true,
+ "stale": false,
  "unit": "vessels per day",
  "window_days": 7
 }
