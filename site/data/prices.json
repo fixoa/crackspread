@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-21",
- "fetched_at": "2026-12-22T17:32:12Z",
- "generated_at": "2026-12-22T17:32:12Z",
+ "as_of": "2026-12-22",
+ "fetched_at": "2026-12-23T21:56:12Z",
+ "generated_at": "2026-12-23T21:56:12Z",
  "history": {
   "brent": [
    66.04,
@@ -1022,10 +1022,6 @@
    64.07,
    64.42,
    62.11,
-   61.55,
-   59.93,
-   60.61,
-   60.69,
    61.35,
    62.22,
    63.7,
@@ -1279,7 +1275,12 @@
    90.83,
    84.37,
    84.28,
-   83.33
+   83.33,
+   85.39,
+   92.59,
+   90.39,
+   92.01,
+   93.05
   ],
   "crack_321": [
    15.326,
@@ -2300,10 +2301,6 @@
    27.282,
    25.254,
    23.226,
-   22.788,
-   22.358,
-   23.24,
-   22.11,
    21.824,
    21.704,
    22.048,
@@ -2557,9 +2554,14 @@
    26.766,
    26.252,
    25.488,
-   25.912
+   25.912,
+   28.008,
+   25.964,
+   26.104,
+   26.074,
+   25.304
   ],
-  "daily_from": "2025-12-15",
+  "daily_from": "2025-12-22",
   "dates": [
    "2006-06-15",
    "2006-06-23",
@@ -3579,10 +3581,6 @@
    "2025-11-28",
    "2025-12-05",
    "2025-12-12",
-   "2025-12-15",
-   "2025-12-16",
-   "2025-12-17",
-   "2025-12-18",
    "2025-12-19",
    "2025-12-22",
    "2025-12-23",
@@ -3836,7 +3834,12 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-14",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-21",
+   "2026-12-22"
   ],
   "diesel_crack": [
    22.37,
@@ -4857,10 +4860,6 @@
    35.68,
    37.136,
    32.474,
-   32.068,
-   31.588,
-   32.84,
-   30.996,
    30.042,
    30.432,
    30.59,
@@ -5114,7 +5113,12 @@
    50.122,
    51.206,
    49.574,
-   49.516
+   49.516,
+   52.706,
+   46.808,
+   49.008,
+   48.018,
+   49.246
   ],
   "gasoline_crack": [
    17.414,
@@ -6135,10 +6139,6 @@
    14.848,
    13.028,
    11.852,
-   11.278,
-   11.008,
-   11.63,
-   10.962,
    10.89,
    11.28,
    10.052,
@@ -6392,7 +6392,12 @@
    4.468,
    5.72,
    5.81,
-   5.71
+   5.71,
+   7.724,
+   2.162,
+   4.572,
+   3.792,
+   3.718
   ],
   "jet_crack": [
    21.53,
@@ -7413,10 +7418,6 @@
    22.03,
    23.696,
    19.328,
-   18.922,
-   18.484,
-   19.82,
-   17.472,
    16.476,
    19.638,
    20.09,
@@ -7670,9 +7671,14 @@
    29.794,
    31.046,
    30.8,
-   30.574
+   30.574,
+   32.882,
+   28.874,
+   30.234,
+   29.874,
+   31.06
   ],
-  "resolution_note": "weekly before 2025-12-15, daily after",
+  "resolution_note": "weekly before 2025-12-22, daily after",
   "wti": [
    69.78,
    70.5,
@@ -8692,10 +8698,6 @@
    58.58,
    60.23,
    57.61,
-   56.97,
-   55.44,
-   56.07,
-   56.22,
    56.8,
    58.18,
    58.55,
@@ -8949,124 +8951,129 @@
    83.75,
    79.0,
    79.19,
-   77.73
+   77.73,
+   80.1,
+   83.67,
+   83.67,
+   84.47,
+   86.64
   ]
  },
  "latest": {
   "brent": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "series_id": "DCOILBRENTEU",
    "source": "FRED DCOILBRENTEU",
    "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "stale": true,
+   "stale": false,
    "unit": "USD/bbl",
-   "value": 83.33
+   "value": 93.05
   },
   "brent_wti_spread": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "formula": "DCOILBRENTEU - DCOILWTICO",
    "inputs": {
-    "DCOILBRENTEU": 83.33,
-    "DCOILWTICO": 77.73
+    "DCOILBRENTEU": 93.05,
+    "DCOILWTICO": 86.64
    },
    "source": "FRED (EIA data), DCOILBRENTEU & DCOILWTICO",
    "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-   "stale": true,
+   "stale": false,
    "unit": "USD/bbl",
-   "value": 5.6
+   "value": 6.41
   },
   "crack_321": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "formula": "(2*DGASNYH*42 + 1*DDFUELNYH*42)/3 - DCOILWTICO",
    "inputs": {
-    "DCOILWTICO": 77.73,
-    "DDFUELNYH": 3.163,
-    "DGASNYH": 2.12
+    "DCOILWTICO": 86.64,
+    "DDFUELNYH": 3.388,
+    "DGASNYH": 2.304
    },
    "source": "FRED (EIA data), DGASNYH & DDFUELNYH & DCOILWTICO",
    "source_url": "https://fred.stlouisfed.org/series/DGASNYH",
-   "stale": true,
+   "stale": false,
    "unit": "USD/bbl",
-   "value": 25.912
+   "value": 25.304
   },
   "diesel_crack": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "formula": "DDFUELNYH*42 - DCOILBRENTEU",
    "inputs": {
-    "DCOILBRENTEU": 83.33,
-    "DDFUELNYH": 3.163
+    "DCOILBRENTEU": 93.05,
+    "DDFUELNYH": 3.388
    },
    "source": "FRED (EIA data), DDFUELNYH & DCOILBRENTEU",
    "source_url": "https://fred.stlouisfed.org/series/DDFUELNYH",
-   "stale": true,
+   "stale": false,
    "unit": "USD/bbl",
-   "value": 49.516
+   "value": 49.246
   },
   "gasoline_crack": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "formula": "DGASNYH*42 - DCOILBRENTEU",
    "inputs": {
-    "DCOILBRENTEU": 83.33,
-    "DGASNYH": 2.12
+    "DCOILBRENTEU": 93.05,
+    "DGASNYH": 2.304
    },
    "source": "FRED (EIA data), DGASNYH & DCOILBRENTEU",
    "source_url": "https://fred.stlouisfed.org/series/DGASNYH",
-   "stale": true,
+   "stale": false,
    "unit": "USD/bbl",
-   "value": 5.71
+   "value": 3.718
   },
   "gasoline_nyh": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "series_id": "DGASNYH",
    "source": "FRED DGASNYH",
    "source_url": "https://fred.stlouisfed.org/series/DGASNYH",
-   "stale": true,
+   "stale": false,
    "unit": "USD/gal",
-   "value": 2.12
+   "value": 2.304
   },
   "heating_oil_nyh": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "series_id": "DHOILNYH",
    "source": "FRED DHOILNYH",
    "source_url": "https://fred.stlouisfed.org/series/DHOILNYH",
-   "stale": true,
+   "stale": false,
    "unit": "USD/gal",
-   "value": 3.051
+   "value": 3.33
   },
   "jet_crack": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "formula": "DJFUELUSGULF*42 - DCOILBRENTEU",
    "inputs": {
-    "DCOILBRENTEU": 83.33,
-    "DJFUELUSGULF": 2.712
+    "DCOILBRENTEU": 93.05,
+    "DJFUELUSGULF": 2.955
    },
    "source": "FRED (EIA data), DJFUELUSGULF & DCOILBRENTEU",
    "source_url": "https://fred.stlouisfed.org/series/DJFUELUSGULF",
-   "stale": true,
+   "stale": false,
    "unit": "USD/bbl",
-   "value": 30.574
+   "value": 31.06
   },
   "jet_gulf": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "series_id": "DJFUELUSGULF",
    "source": "FRED DJFUELUSGULF",
    "source_url": "https://fred.stlouisfed.org/series/DJFUELUSGULF",
-   "stale": true,
+   "stale": false,
    "unit": "USD/gal",
-   "value": 2.712
+   "value": 2.955
   },
   "retail_diesel_us": {
    "as_of": "2026-12-21",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "note": "Weekly average, dated by the Monday of the survey week.",
    "series_id": "GASDESW",
    "source": "FRED GASDESW",
@@ -9078,7 +9085,7 @@
   },
   "retail_gasoline_us": {
    "as_of": "2026-12-21",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "note": "Weekly average, dated by the Monday of the survey week.",
    "series_id": "GASREGW",
    "source": "FRED GASREGW",
@@ -9089,24 +9096,24 @@
    "value": 3.324
   },
   "ulsd_nyh": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "series_id": "DDFUELNYH",
    "source": "FRED DDFUELNYH",
    "source_url": "https://fred.stlouisfed.org/series/DDFUELNYH",
-   "stale": true,
+   "stale": false,
    "unit": "USD/gal",
-   "value": 3.163
+   "value": 3.388
   },
   "wti": {
-   "as_of": "2026-12-15",
-   "fetched_at": "2026-12-22T17:32:12Z",
+   "as_of": "2026-12-22",
+   "fetched_at": "2026-12-23T21:56:12Z",
    "series_id": "DCOILWTICO",
    "source": "FRED DCOILWTICO",
    "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
-   "stale": true,
+   "stale": false,
    "unit": "USD/bbl",
-   "value": 77.73
+   "value": 86.64
   }
  },
  "schema_version": 1,
@@ -9115,30 +9122,30 @@
  "stale": false,
  "stats": {
   "brent_wti_spread": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-22",
    "mean_2015_2019": 4.183,
    "mean_prev_year": 3.582,
-   "n": 5028,
+   "n": 5033,
    "prev_year": 2025,
-   "value": 5.6
+   "value": 6.41
   },
   "crack_321": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-22",
    "history_start": "2006-06-14",
-   "level": 2,
-   "level_label": "Widening (said with a straight face)",
+   "level": 1,
+   "level_label": "Visible",
    "max": 81.86,
    "max_date": "2026-09-25",
    "mean_2015_2019": 18.018,
    "mean_prev_year": 23.464,
-   "n": 5038,
+   "n": 5043,
    "note": "Daily values since 2006-06-14; percentile_now = share of days with a value <= the current one.",
-   "percentile_now": 75.1,
+   "percentile_now": 73.6,
    "prev_year": 2025,
-   "value": 25.912
+   "value": 25.304
   },
   "diesel_crack": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-22",
    "history_start": "2006-06-14",
    "level": 3,
    "level_label": "Gaping",
@@ -9146,14 +9153,14 @@
    "max_date": "2022-05-11",
    "mean_2015_2019": 15.991,
    "mean_prev_year": 28.87,
-   "n": 5095,
+   "n": 5100,
    "note": "Daily values since 2006-06-14; percentile_now = share of days with a value <= the current one.",
    "percentile_now": 93.2,
    "prev_year": 2025,
-   "value": 49.516
+   "value": 49.246
   },
   "gasoline_crack": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-22",
    "history_start": "2006-06-14",
    "level": 0,
    "level_label": "Hairline",
@@ -9161,14 +9168,14 @@
    "max_date": "2022-06-03",
    "mean_2015_2019": 12.762,
    "mean_prev_year": 15.402,
-   "n": 5056,
+   "n": 5061,
    "note": "Daily values since 2006-06-14; percentile_now = share of days with a value <= the current one.",
-   "percentile_now": 14.0,
+   "percentile_now": 7.5,
    "prev_year": 2025,
-   "value": 5.71
+   "value": 3.718
   },
   "jet_crack": {
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-22",
    "history_start": "2006-06-14",
    "level": 2,
    "level_label": "Widening (said with a straight face)",
@@ -9176,11 +9183,11 @@
    "max_date": "2008-09-12",
    "mean_2015_2019": 12.002,
    "mean_prev_year": 19.857,
-   "n": 5051,
+   "n": 5056,
    "note": "Daily values since 2006-06-14; percentile_now = share of days with a value <= the current one.",
-   "percentile_now": 88.4,
+   "percentile_now": 88.8,
    "prev_year": 2025,
-   "value": 30.574
+   "value": 31.06
   }
  }
 }

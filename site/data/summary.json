@@ -1,83 +1,83 @@
 {
- "as_of": "2026-12-23T17:05:00Z",
+ "as_of": "2026-12-23T21:35:14Z",
  "crack_o_meter": {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-22",
   "label": "Gaping",
   "level": 3,
   "percentile": 93.2,
-  "stale": true,
+  "stale": false,
   "unit": "USD/bbl",
-  "value": 49.516
+  "value": 49.246
  },
  "deltas": {
   "brent": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 83.33,
+   "as_of": "2026-12-22",
+   "delta": 9.72,
+   "now": 93.05,
    "prev": 83.33,
    "prev_as_of": "2026-12-15",
    "unit": "USD/bbl"
   },
   "brent_wti_spread": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 5.6,
+   "as_of": "2026-12-22",
+   "delta": 0.81,
+   "now": 6.41,
    "prev": 5.6,
    "prev_as_of": "2026-12-15",
    "unit": "USD/bbl"
   },
   "crack_321": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 25.912,
+   "as_of": "2026-12-22",
+   "delta": -0.608,
+   "now": 25.304,
    "prev": 25.912,
    "prev_as_of": "2026-12-15",
    "unit": "USD/bbl"
   },
   "diesel_crack": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 49.516,
+   "as_of": "2026-12-22",
+   "delta": -0.27,
+   "now": 49.246,
    "prev": 49.516,
    "prev_as_of": "2026-12-15",
    "unit": "USD/bbl"
   },
   "gasoline_crack": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 5.71,
+   "as_of": "2026-12-22",
+   "delta": -1.992,
+   "now": 3.718,
    "prev": 5.71,
    "prev_as_of": "2026-12-15",
    "unit": "USD/bbl"
   },
   "gasoline_nyh": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 2.12,
+   "as_of": "2026-12-22",
+   "delta": 0.184,
+   "now": 2.304,
    "prev": 2.12,
    "prev_as_of": "2026-12-15",
    "unit": "USD/gal"
   },
   "heating_oil_nyh": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 3.051,
+   "as_of": "2026-12-22",
+   "delta": 0.279,
+   "now": 3.33,
    "prev": 3.051,
    "prev_as_of": "2026-12-15",
    "unit": "USD/gal"
   },
   "jet_crack": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 30.574,
+   "as_of": "2026-12-22",
+   "delta": 0.486,
+   "now": 31.06,
    "prev": 30.574,
    "prev_as_of": "2026-12-15",
    "unit": "USD/bbl"
   },
   "jet_gulf": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 2.712,
+   "as_of": "2026-12-22",
+   "delta": 0.243,
+   "now": 2.955,
    "prev": 2.712,
    "prev_as_of": "2026-12-15",
    "unit": "USD/gal"
@@ -126,27 +126,27 @@
    "unit": "million barrels per day"
   },
   "ulsd_nyh": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 3.163,
+   "as_of": "2026-12-22",
+   "delta": 0.225,
+   "now": 3.388,
    "prev": 3.163,
    "prev_as_of": "2026-12-15",
    "unit": "USD/gal"
   },
   "wti": {
-   "as_of": "2026-12-15",
-   "delta": 0.0,
-   "now": 77.73,
+   "as_of": "2026-12-22",
+   "delta": 8.91,
+   "now": 86.64,
    "prev": 77.73,
    "prev_as_of": "2026-12-15",
    "unit": "USD/bbl"
   }
  },
  "fallback": true,
- "fetched_at": "2026-12-23T17:14:30Z",
- "generated_at": "2026-12-23T17:14:30Z",
- "headline": "Diesel crack: no fresh FRED data, last value $49.52/bbl (as of 2026-12-15)",
- "inputs_digest": "ec972801c2f711ebaf645a9d1ee930c430c14ecb",
+ "fetched_at": "2026-12-23T21:56:12Z",
+ "generated_at": "2026-12-23T21:56:12Z",
+ "headline": "Diesel crack -0.27 $/bbl since last update, now $49.25/bbl (as of 2026-12-22)",
+ "inputs_digest": "531a9fa801cc6a9ba50a3aca1d49d971cafeeb53",
  "model": "",
  "provider": "none",
  "quips": [],
@@ -157,33 +157,33 @@
  "what_changed": [
   {
    "sources": [
-    "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMFVIMlN6VHZJamVBN0ZzTzYtcDFUM0FzRUlPNlI1MzB0ZjZYZ0hldk1ySzBWX1Y1WWRVLXFpNEJLVk9HSWlibGVZcjdpcEhBMlo2Q29OWWFVa3JSSWMtbDlMRllKd1FHVEpibHFWSGNGdlpfLWZsaDdkbE5tOHZqb2Y5UG5NZzd2YzdZ?oc=5"
    ],
-   "text": "EIA Shows US Petroleum Inventories Resume Their Climb"
+   "text": "Sembcorp to Supply Gas to Aster Power and Takes Equity Stake"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjIzQW9ONWpMYUxzeG1GaWg5ZTE2dThkbjZMaXdfWVBvRjhxM1ZDbzlFRHc0WDJYVjdPTkFZY1FQaWVNOHE4VjZWYzN1V09IUm5KMG9WUWh5VWMtOG5zMVlVRzl5RDRuSkV4M2o1OU1RR0trQVF0ODh1bzlMWFlkdUZlUjlPS2ZLSEVNS3Nya0QzQTVtOXFuUVhB?oc=5"
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPbjZEdWJ1VS01bXk0MDYzcnJTdnMzbGJVaDlZS0xBaE84MHpFVGR5TE1ydlZva1UxRVJKX2dQWFdiQmdlZE5YZ3NKN3FXVFg4M2V6T0JCWlRRTk1RSEVHcVhEMjV1alJUTDgzVHhwWWhMTWRmM3ZoYXNwS0I?oc=5"
    ],
-   "text": "Yandex Maps has begun hiding Russian military facilities on a large scale using a \"virtual forest\""
+   "text": "Is Trump planning to invade Cuba? What we know"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0pxY3ZrS2M0UHdWX0pSWmQweVc2OFI5NG5TSk15Qi1acF9qcm94YlJ2RXdyQXA3SmFLblhvcmNNWkVEd0U4dUpaVFpoMWlBOXlwc0pUOHZqc3JPQ014eVh4ZDlRQ1A3bDdZTTVXc3dPdUNYRXhBMGlnR1Vab29ndHlB0gGHAUFVX3lxTE1mOUtSMm9UdzdJb2o5Yl82aUt4eElBWXFqWXgyM3BaYkdsVjZsMkppaHk4aWE1NWNlaDZaY3VJV25aWE9BUDlFazVUdHpycXk4Z21USm0yd1ZYUkpKMW5uT0J2aFMxUmlpazNxaE4zalE1bmR6eFlQZHdTZGlZVkV4QUliUXVUMA?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Pa0x6bnRkalhYbnBqVEJsZXpaQ21uVVlveGlEQmZobjZHX0YxVE51V2Nkb1hLa2dndEFPTGtMTDkzLU5fSFB5SXJ5cVYyTW9vVkN4aGV6d29JOGw0SFEtWU10Vnh4X1VnYWRWelhSX08zbTZRRGc?oc=5"
    ],
-   "text": "The problem with crop-based jet fuel"
+   "text": "Trump Says No Immediate Plan to Strike Iran; Oil Plunges Over 3% as U.S. Crude Inventories Unexpectedly Rise"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaURUNkVuOHlIX1puU21iQUsyMUIyNEtqbFVkLVd1OWl5RUxJdGY4N1ZRenBHZGtmTm1XdDRvSDQyNWVxbEZiVzFwZXZFcWMwZzk1MGhmalJjYjZJRVFTV3BtVlU2VTFib1BfbGtvTFdZMHlMXzJQajRXX1UwdXNTbW10QW9IZDdfekVHVUF3S00yb1RXbHp1dUdB?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2tOYWlMd1RSTnZVZGxTbXRTc2E3cmp4SFFvdEg3OGNVY2NtRHVLdkh4dGc0YklPaFBKbWg4cE9hVmhpbGVXbFdxdncwNktxWTdzWlVKb00xMkhvUEtjRDdEUG45VEItQkx5N3luVEZndERvVU0tbzFuY0d3WUc4alNpV3lyOVR0eGxYZ29kbU0tNHRmUktoNU1Jc29ndWNX?oc=5"
    ],
-   "text": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught"
+   "text": "Nigeria Extends OPEC Quota Streak To Seven Months As Crude Output Rises 1.72%"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MTnFqUHE2c0lHdjVyU1pOazR3RzFrakNzSXdPQUw4aTRlcExFMjNjemg2aEMtandkQ25pMkduUUlYZGZmaUxmTmJoSmM?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxObC1ja3E4UExNV3kxMjY2ZnJyWVFzcEpJQ1p1MGR2eDRpVnc2bzByTnI1dTEyc0lFcEI0Q0xDRmM3VFdBVWh4UmFGWTFweHdnbWZxOER0cDlZVElVOUpkM0pqVWlqZk5LcTJMTERveEZzaUlzQzFWc3NwY2VzQTJNZlZfVTVldXE4c2plalpGY2Nibmc0U2FsQUJBSE1QV29iNE9ybUhTSk9icjFscmc?oc=5"
    ],
-   "text": "OPEC and OPEC+ navigate supply security, 2027 demand outlook, and energy transition"
+   "text": "Paradise Jets adds Learjet 60XRs to JetShare, with shares from $490,000"
   }
  ]
 }
