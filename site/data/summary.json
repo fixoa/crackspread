@@ -1,83 +1,83 @@
 {
- "as_of": "2026-12-30T10:34:18Z",
+ "as_of": "2026-12-30T22:41:00Z",
  "crack_o_meter": {
-  "as_of": "2026-12-22",
-  "label": "Gaping",
-  "level": 3,
-  "percentile": 93.2,
-  "stale": true,
+  "as_of": "2026-12-29",
+  "label": "Widening (said with a straight face)",
+  "level": 2,
+  "percentile": 88.9,
+  "stale": false,
   "unit": "USD/bbl",
-  "value": 49.246
+  "value": 37.28
  },
  "deltas": {
   "brent": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 93.05,
+   "as_of": "2026-12-29",
+   "delta": -4.96,
+   "now": 88.09,
    "prev": 93.05,
    "prev_as_of": "2026-12-22",
    "unit": "USD/bbl"
   },
   "brent_wti_spread": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 6.41,
+   "as_of": "2026-12-29",
+   "delta": 0.78,
+   "now": 7.19,
    "prev": 6.41,
    "prev_as_of": "2026-12-22",
    "unit": "USD/bbl"
   },
   "crack_321": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 25.304,
+   "as_of": "2026-12-29",
+   "delta": -2.114,
+   "now": 23.19,
    "prev": 25.304,
    "prev_as_of": "2026-12-22",
    "unit": "USD/bbl"
   },
   "diesel_crack": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 49.246,
+   "as_of": "2026-12-29",
+   "delta": -11.966,
+   "now": 37.28,
    "prev": 49.246,
    "prev_as_of": "2026-12-22",
    "unit": "USD/bbl"
   },
   "gasoline_crack": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 3.718,
+   "as_of": "2026-12-29",
+   "delta": 1.642,
+   "now": 5.36,
    "prev": 3.718,
    "prev_as_of": "2026-12-22",
    "unit": "USD/bbl"
   },
   "gasoline_nyh": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 2.304,
+   "as_of": "2026-12-29",
+   "delta": -0.079,
+   "now": 2.225,
    "prev": 2.304,
    "prev_as_of": "2026-12-22",
    "unit": "USD/gal"
   },
   "heating_oil_nyh": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 3.33,
+   "as_of": "2026-12-29",
+   "delta": -0.35,
+   "now": 2.98,
    "prev": 3.33,
    "prev_as_of": "2026-12-22",
    "unit": "USD/gal"
   },
   "jet_crack": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 31.06,
+   "as_of": "2026-12-29",
+   "delta": -10.118,
+   "now": 20.942,
    "prev": 31.06,
    "prev_as_of": "2026-12-22",
    "unit": "USD/bbl"
   },
   "jet_gulf": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 2.955,
+   "as_of": "2026-12-29",
+   "delta": -0.359,
+   "now": 2.596,
    "prev": 2.955,
    "prev_as_of": "2026-12-22",
    "unit": "USD/gal"
@@ -126,27 +126,27 @@
    "unit": "million barrels per day"
   },
   "ulsd_nyh": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 3.388,
+   "as_of": "2026-12-29",
+   "delta": -0.403,
+   "now": 2.985,
    "prev": 3.388,
    "prev_as_of": "2026-12-22",
    "unit": "USD/gal"
   },
   "wti": {
-   "as_of": "2026-12-22",
-   "delta": 0.0,
-   "now": 86.64,
+   "as_of": "2026-12-29",
+   "delta": -5.74,
+   "now": 80.9,
    "prev": 86.64,
    "prev_as_of": "2026-12-22",
    "unit": "USD/bbl"
   }
  },
  "fallback": true,
- "fetched_at": "2026-12-30T10:40:37Z",
- "generated_at": "2026-12-30T10:40:37Z",
- "headline": "Diesel crack: no fresh FRED data, last value $49.25/bbl (as of 2026-12-22)",
- "inputs_digest": "347d7048ad7575b8f7a02501758427ca509f41d4",
+ "fetched_at": "2026-12-30T22:45:58Z",
+ "generated_at": "2026-12-30T22:45:58Z",
+ "headline": "Diesel crack -11.97 $/bbl since last update, now $37.28/bbl (as of 2026-12-29)",
+ "inputs_digest": "223a1848ba3afd94fe2929e7a04354cc07682805",
  "model": "",
  "provider": "none",
  "quips": [],
@@ -157,33 +157,33 @@
  "what_changed": [
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWotVXZlMFVZRy1UZWl6bWF0OWdHTnduOFAxZW5lbkV5NzJMNXlTM3E4TFJMMm1yTDJoUkpEZjY3U3NwVzIybW9yS0JwdUU1ZTBKY19DX2hnNXJaZnB3eEF3QlowWW9RVVFrOHpZUTFTa3VYT0RWQU0yZ25lajJRQ3N5R1FmRzR4VjNGN3VZTmFrV1FnRS12QktxeG9QZ2FRaEVrb1NB0gGrAUFVX3lxTE04dGNtV0JyeDQtTkhjeXo4QmlKeXZHSndWNXBMM3FxUnV5Tzg3cTB2OHhhZHMtbkRsYXBsU19jRXZ1U0lQX3pPSV9tODE2aXA3LXVmRFhvNnNzTXpyM092dXE4Z0hWZktVOXZ2Y2t3WDVDTTFVYXpURXptcHYycVUtSmdpbVVScDYweUpqZkQ1cmRuQzV2UEtueVl2MDlmdzlQMTJGdTlhbVdKSQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5"
    ],
-   "text": "Iran in Full Control of Hormuz Strait: Army General"
+   "text": "Yemen’s Houthis attack Saudi ports, airport and power station"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE1DNmdLU1YwTktTMEFLT0FMRWNBTFJuYWE2YmIyTFhfSFNhVUs3bFkweGkyLWd6VmkzT2xJaUFiM1pRLThTbDhMeFVoVk4xVXNReHI4Vzk5R25sNEU2RXVEZWhjVmY3NUxIWFdvX0pVbXNIUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2tOYWlMd1RSTnZVZGxTbXRTc2E3cmp4SFFvdEg3OGNVY2NtRHVLdkh4dGc0YklPaFBKbWg4cE9hVmhpbGVXbFdxdncwNktxWTdzWlVKb00xMkhvUEtjRDdEUG45VEItQkx5N3luVEZndERvVU0tbzFuY0d3WUc4alNpV3lyOVR0eGxYZ29kbU0tNHRmUktoNU1Jc29ndWNX?oc=5"
    ],
-   "text": "Iran’s Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More"
+   "text": "Nigeria Extends OPEC Quota Streak To Seven Months As Crude Output Rises 1.72%"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnNWx2dlg4LUJCRTdUNG44a0dna1NWVlEwbW1lNWdRWEN1S0I2dU16cXR0NGhXOUNTR2FyU3lOVlFsX3FULXBUS2l5ZWQxMF9RSVp4ZHNTMDJfRzc0blgyd0tmWnhCVkI1NzR2T1pOWTNGSjRnUDNmQ09R?oc=5"
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRDJUNFF2cE1XaXF1ejc4dmRVSlFzLVlMejFLVVN4YktxaUxoaHpuMXZvNnRjcHBQZVlfUzRvOE1pZlFnMi1WRVFEdk1XTzBpd3RLUG80NFc2dnZhSUNlOFhFeHN6YVFzWjl2M3VBSkQ0Z0l6UWI1aHBaaVJ4YVQydFFYMWRpTEdwc0d4VWVXWEV0MUxfQ1U2Qk1UZGZ3VUJiTGFld2JmMEhCaF9VSGZBMlZFZkRTa3dn?oc=5"
    ],
-   "text": "Top 10: CEO Strategies to Watch in 2027"
+   "text": "Florida bill proposes statewide aerial highway network for electric aircraft"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJR2d5RFlsbnMxcTdudGZxLS1pMHZIeGljR29mTTBSWl9IQWtHaFhKcVdFNm1kQTJ2R2tNYkNZWkc0Sk11Qjd2XzZIMmVYS2RMNENTWXRyMA?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1RpdEdnR29Wb2EyUGRzcXlvTUJMZ3NoQUVGcG1TUW5Nc3MxbVgwaVpwanFCNHZyR1NYQzY4dzRFai1KWFZQNVdNS0doNzRiYTRIVXF5ODRndlNjaW9vTXh0S0EtUm5SRlVyZmRYcWpVeHBrb3NDUGxVY3l3Q0hwdmJ6YXo5bzE4bV9DSTVWeTlhWUtqc1BQQzdQM2kxLWNzbkFJcA?oc=5"
    ],
-   "text": "Azerbaijani fuel supplies helped Armenia weather global oil market crisis – Pashinyan"
+   "text": "From oil supply disruptions to AI investment, the forces that shaped 2026"
   },
   {
    "sources": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaHE2cWV0Y0NTdks2QVctUThYWXEtTUhhcGRrSWJRcGwwbUliNVRVU21wTlBISlFFM1ZOaWR6LTNtaXkxd3BpTmNSZ2doOTI3dENuMEI3SEZhbGdPbTI3SkJ0cFFlejY2QmtLSGo1TUdQVjVRWHo3ZU53VmZ1VDFjamo4VmVReUZjNFZVM091d3g0Z0xNSzJoYVNqZEhsenN0eGQ5R1BIb1lOYWZ3dVE?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEo1OGtINFJldU5uajZiblNETkQ1akRleTQyRXRNWHNSMTdjdGp0Mks1RXpkRU5ibkhfTWFmSGdOUk10NjdDU05YVUZBalJJNDJ1OTByQXpLRGhNeERVM3VNT0l6RDZSUkFuRGdsOVBRNkVWUlp6S3htZGlaUXgwLU13b1hudDAxZUJCWVJfNkFYeXV3WUhzUmZyVWZhNXBJVGpHWTNjNmJKYU1fLWR1Mjl5cVJoQUk?oc=5"
    ],
-   "text": "WoodMac Compares Domestic, Imported Oil Effects on UK"
+   "text": "Drone Attack Kills Indian Sailor on Cargo Ship in Strait of Hormuz, India Says"
   }
  ]
 }
