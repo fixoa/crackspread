@@ -2,20 +2,20 @@
  "as_of": "2026-12-08",
  "current": {
   "brent": null,
-  "consumption": 104.75,
+  "consumption": 101.86,
   "is_forecast": true,
-  "nonopec": 78.6,
-  "opec": 26.26,
-  "period": "2026-12",
-  "production": 104.85,
-  "stock_draw": -0.1,
+  "nonopec": 78.36,
+  "opec": 26.68,
+  "period": "2027-01",
+  "production": 105.04,
+  "stock_draw": -3.19,
   "wti": null
  },
- "current_month": "2026-12",
+ "current_month": "2027-01",
  "data_url": "https://www.eia.gov/outlooks/steo/xls/STEO_m.xlsx",
- "fetched_at": "2026-12-08T21:56:08Z",
+ "fetched_at": "2027-01-01T10:58:50Z",
  "forecast_completed": "2026-12-03",
- "generated_at": "2026-12-08T21:56:08Z",
+ "generated_at": "2027-01-01T10:58:50Z",
  "months": [
   {
    "brent": null,
@@ -405,7 +405,7 @@
   {
    "brent": null,
    "consumption": 104.75,
-   "is_forecast": true,
+   "is_forecast": false,
    "nonopec": 78.6,
    "opec": 26.26,
    "period": "2026-12",
@@ -632,7 +632,7 @@
   },
   {
    "consumption": 103.8,
-   "is_forecast": true,
+   "is_forecast": false,
    "period": "2026Q4",
    "production": 105.0,
    "stock_draw": -1.2
@@ -682,7 +682,7 @@
  "source": "EIA Short-Term Energy Outlook (STEO), December 2026",
  "source_url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
  "stale": false,
- "status": "balanced",
+ "status": "surplus",
  "steo_edition": "December 2026",
  "steo_release": "2026-12-08",
  "unit": "million barrels per day",
